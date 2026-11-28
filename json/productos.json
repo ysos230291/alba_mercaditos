@@ -18,7 +18,7 @@
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
-            "Cantidad": 13.0,
+            "Cantidad": 11.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -39,14 +39,14 @@
             "Codigo": 11,
             "Nombre": "File de huevos 30u",
             "Precio": 4.8,
-            "Cantidad": 10.0,
+            "Cantidad": 5.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 20,
             "Nombre": "Salchichas 340g",
             "Precio": 1.8,
-            "Cantidad": 24.0,
+            "Cantidad": 18.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -67,7 +67,7 @@
             "Codigo": 33,
             "Nombre": "Galletas María",
             "Precio": 1.0,
-            "Cantidad": 30.0,
+            "Cantidad": 25.0,
             "Categoria": "Confituras"
         },
         {
@@ -123,21 +123,21 @@
             "Codigo": 63,
             "Nombre": "Galletas Crakeñas soda 324g",
             "Precio": 2.6,
-            "Cantidad": 22.0,
+            "Cantidad": 21.0,
             "Categoria": "Confituras"
         },
         {
             "Codigo": 65,
             "Nombre": "Pasta de bocaditos 500g",
             "Precio": 4.6,
-            "Cantidad": 29.0,
+            "Cantidad": 27.0,
             "Categoria": "Confituras"
         },
         {
             "Codigo": 68,
             "Nombre": "Café Nezca 250g",
             "Precio": 4.5,
-            "Cantidad": 48.0,
+            "Cantidad": 47.0,
             "Categoria": "Café"
         },
         {
@@ -228,14 +228,14 @@
             "Codigo": 91,
             "Nombre": "Macarrones 500g",
             "Precio": 1.0,
-            "Cantidad": 23.0,
+            "Cantidad": 19.0,
             "Categoria": "Básicos"
         },
         {
             "Codigo": 95,
             "Nombre": "Sopa res instantánea",
             "Precio": 0.6,
-            "Cantidad": 35.0,
+            "Cantidad": 20.0,
             "Categoria": "Básicos"
         },
         {
@@ -270,7 +270,7 @@
             "Codigo": 105,
             "Nombre": "Malta Guajira 1,5Lt",
             "Precio": 2.5,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Bebidas"
         },
         {
@@ -382,21 +382,21 @@
             "Codigo": 145,
             "Nombre": "Leche condensada 390g",
             "Precio": 1.4,
-            "Cantidad": 23.0,
+            "Cantidad": 22.0,
             "Categoria": "Lácteos"
         },
         {
             "Codigo": 147,
             "Nombre": "Leche 1kg Lela",
             "Precio": 6.0,
-            "Cantidad": 9.0,
+            "Cantidad": 6.0,
             "Categoria": "Lácteos"
         },
         {
             "Codigo": 157,
             "Nombre": "Set 4 vasitos yogurt fresa",
             "Precio": 2.5,
-            "Cantidad": 37.0,
+            "Cantidad": 36.0,
             "Categoria": "Lácteos"
         },
         {
@@ -417,7 +417,7 @@
             "Codigo": 160,
             "Nombre": "Set 4 vasitos yogurt macedonia",
             "Precio": 2.5,
-            "Cantidad": 36.0,
+            "Cantidad": 35.0,
             "Categoria": "Lácteos"
         },
         {
@@ -466,7 +466,7 @@
             "Codigo": 61,
             "Nombre": "Galleta Soda 7 tacos",
             "Precio": 3.0,
-            "Cantidad": 35.0,
+            "Cantidad": 33.0,
             "Categoria": "Confituras"
         },
         {
@@ -676,7 +676,7 @@
             "Codigo": 73,
             "Nombre": "Aceite 900ml",
             "Precio": 4.0,
-            "Cantidad": 25.0,
+            "Cantidad": 24.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -690,7 +690,7 @@
             "Codigo": 332,
             "Nombre": "Néctar de mango Nezca 24u",
             "Precio": 18.0,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Bebidas"
         },
         {
@@ -739,7 +739,7 @@
             "Codigo": 360,
             "Nombre": "Mayonesa Celorrio 500g",
             "Precio": 4.0,
-            "Cantidad": 33.0,
+            "Cantidad": 32.0,
             "Categoria": "Confituras"
         },
         {
@@ -1072,17 +1072,10 @@
             "Categoria": "Básicos"
         },
         {
-            "Codigo": 52,
-            "Nombre": "Barra de guayaba Conchita",
-            "Precio": 1.8,
-            "Cantidad": 3.0,
-            "Categoria": "Confituras"
-        },
-        {
             "Codigo": 440,
             "Nombre": "Ketshup 310g",
             "Precio": 2.0,
-            "Cantidad": 41.0,
+            "Cantidad": 37.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -2161,6 +2154,72 @@
             "Nombre": "Liuva",
             "Apellidos": "Fonte",
             "Telefono": "+533057637262"
+        },
+        {
+            "Id": 88,
+            "Nombre": "Janet",
+            "Apellidos": "Tirador",
+            "Telefono": "+18132205057"
+        },
+        {
+            "Id": 89,
+            "Nombre": "osmin",
+            "Apellidos": "Arce",
+            "Telefono": "+17734399084"
+        },
+        {
+            "Id": 90,
+            "Nombre": "Carlos Manuel",
+            "Apellidos": "Alvarez",
+            "Telefono": "+16468372721"
+        },
+        {
+            "Id": 91,
+            "Nombre": "Darien",
+            "Apellidos": "Figueroa",
+            "Telefono": "+14866605225"
+        },
+        {
+            "Id": 92,
+            "Nombre": "Dalina",
+            "Apellidos": "Cejas Echevarría",
+            "Telefono": "+13053179661"
+        },
+        {
+            "Id": 93,
+            "Nombre": "Dalina",
+            "Apellidos": "Cejas",
+            "Telefono": "+13053179661"
+        },
+        {
+            "Id": 94,
+            "Nombre": "Pedro",
+            "Apellidos": "Vives",
+            "Telefono": "+534076935880"
+        },
+        {
+            "Id": 95,
+            "Nombre": "Iliana",
+            "Apellidos": "Acosta",
+            "Telefono": "+17863657836"
+        },
+        {
+            "Id": 96,
+            "Nombre": "Lianet",
+            "Apellidos": "Diaz Chirino",
+            "Telefono": "+533052444090"
+        },
+        {
+            "Id": 97,
+            "Nombre": "Dayicel",
+            "Apellidos": "Valdes",
+            "Telefono": "+12397849144"
+        },
+        {
+            "Id": 98,
+            "Nombre": "Iralde",
+            "Apellidos": "Pereda",
+            "Telefono": "+12394505333"
         }
     ],
     "receptores": [
@@ -3024,6 +3083,139 @@
             "Apellidos": "Fajardo",
             "Telefono": "+5350033141",
             "Direccion": "Telefono: 50033141 Roberto Marin  Direccion: Calle"
+        },
+        {
+            "Id": 124,
+            "Nombre": "Liset",
+            "Apellidos": "Montesino Avila",
+            "Telefono": "+5352549750",
+            "Direccion": "Calle nueva # 6 Reparto Mijares antes de llegar al"
+        },
+        {
+            "Id": 125,
+            "Nombre": "javier",
+            "Apellidos": "Ribet Ramos",
+            "Telefono": "+5352939926",
+            "Direccion": "Colon #7 e/ Marti y Maximo gomez,. Pinar del rio"
+        },
+        {
+            "Id": 126,
+            "Nombre": "Yamilet",
+            "Apellidos": "Estupiñan Gutierrez",
+            "Telefono": "+5352544303",
+            "Direccion": "Km4  carretera a Luis Lazo , Esificio B apto 3"
+        },
+        {
+            "Id": 127,
+            "Nombre": "Gustavo",
+            "Apellidos": "Domínguez Pérez",
+            "Telefono": "+5354885272",
+            "Direccion": "Km 4 y medio. Luis  Lazo. En la parada después de "
+        },
+        {
+            "Id": 128,
+            "Nombre": "daniela",
+            "Apellidos": "Figueroa",
+            "Telefono": "+5359117166",
+            "Direccion": "Kilómetro 2 y 1/2 carretera a viñales #247"
+        },
+        {
+            "Id": 129,
+            "Nombre": "Damarys",
+            "Apellidos": "Echevarría Cabrera",
+            "Telefono": "+5358542079",
+            "Direccion": "CALLE ANTONIO TARAFA $ 356 ALTOS E/ CALLE C Y CALL"
+        },
+        {
+            "Id": 130,
+            "Nombre": "Jose",
+            "Apellidos": "Gomez Casado",
+            "Telefono": "+5355239457",
+            "Direccion": "Calle 4 # 12/ calle final y calle A Reparto 10 Oct"
+        },
+        {
+            "Id": 131,
+            "Nombre": "Yoslayma",
+            "Apellidos": "Hernández Martínez",
+            "Telefono": "+5354883291",
+            "Direccion": "Calle D # 3 / 2da y 3ra Reprto Hermanos Cruz"
+        },
+        {
+            "Id": 132,
+            "Nombre": "Iluminada",
+            "Apellidos": "Jaime Miranda",
+            "Telefono": "+535356610774",
+            "Direccion": "Frank País 140 interior edificio 6 apartamento C2 "
+        },
+        {
+            "Id": 133,
+            "Nombre": "Iluminada",
+            "Apellidos": "Jaime Miranda",
+            "Telefono": "+535356610774",
+            "Direccion": "Frank País 140 interior edificio 6 apartamento C2 "
+        },
+        {
+            "Id": 134,
+            "Nombre": "Idania",
+            "Apellidos": "Acosta",
+            "Telefono": "+5353278316",
+            "Direccion": "Biplantas del fondo de la ESPA ( segunda entrada)"
+        },
+        {
+            "Id": 135,
+            "Nombre": "Iluminada",
+            "Apellidos": "Jaime Miranda",
+            "Telefono": "+535356610774",
+            "Direccion": "Frank País 140 interior edificio 6 apartamento C2 "
+        },
+        {
+            "Id": 136,
+            "Nombre": "Elaine",
+            "Apellidos": "Hernandez Valido",
+            "Telefono": "+5359992295",
+            "Direccion": "Calle 47, numero 5083 Cinsolacion del Sur, Pinar d"
+        },
+        {
+            "Id": 137,
+            "Nombre": "Rodrigo",
+            "Apellidos": "Medina Diaz",
+            "Telefono": "+5353900942",
+            "Direccion": "Entronque de herradura"
+        },
+        {
+            "Id": 138,
+            "Nombre": "Idania",
+            "Apellidos": "Méndez Porra",
+            "Telefono": "+5353031891",
+            "Direccion": "Avenida Rafael Ferro #455 A E/ Calle Anillo 1 y Ca"
+        },
+        {
+            "Id": 139,
+            "Nombre": "Maria Angelica",
+            "Apellidos": "Valdes Tumbeiro",
+            "Telefono": "+5354509710",
+            "Direccion": "Calle Camilo Cienfuegos Edificio Biplanta 6 Apto 2"
+        },
+        {
+            "Id": 140,
+            "Nombre": "Carmen Elena",
+            "Apellidos": "Naranjo Cardentey",
+            "Telefono": "+5354440438",
+            "Direccion": "Pasaje A # 21 entre Calle A y Calle Proyecto, Repa"
+        },
+        {
+            "Id": 141,
+            "Nombre": "Damarys",
+            "Apellidos": "Echevarría Cabrera",
+            "Telefono": "+5358542079",
+            "Direccion": "CALLE ANTONIO TARAFA $ 356 ALTOS E/ CALLE C Y CALL"
+        },
+        {
+            "Id": 142,
+            "Nombre": "Maria Alina",
+            "Apellidos": "Martinez Rodriguez",
+            "Telefono": "+5353747099",
+            "Direccion": "Km 5 Carretera a la coloma al lado de la fábrica d"
         }
     ]
 }
