@@ -17,22 +17,22 @@
         {
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
-            "Precio": 12.0,
-            "Cantidad": 5.0,
+            "Precio": 10.5,
+            "Cantidad": 17.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 9,
             "Nombre": "Hígado de pollo 1kg",
             "Precio": 2.4,
-            "Cantidad": 12.0,
+            "Cantidad": 10.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 11,
             "Nombre": "File de huevos 30u",
             "Precio": 4.8,
-            "Cantidad": 64.0,
+            "Cantidad": 54.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -127,6 +127,13 @@
             "Categoria": "Confituras"
         },
         {
+            "Codigo": 62,
+            "Nombre": "Galletas Crakeñas  mantequilla 324g",
+            "Precio": 2.6,
+            "Cantidad": 26.0,
+            "Categoria": "Confituras"
+        },
+        {
             "Codigo": 63,
             "Nombre": "Galletas Crakeñas soda 324g",
             "Precio": 2.6,
@@ -211,6 +218,13 @@
             "Categoria": "Para la cocina"
         },
         {
+            "Codigo": 87,
+            "Nombre": "Frijol negro 1kg",
+            "Precio": 2.0,
+            "Cantidad": 39.0,
+            "Categoria": "Básicos"
+        },
+        {
             "Codigo": 88,
             "Nombre": "Arroz bolsa 1kg",
             "Precio": 1.4,
@@ -278,13 +292,6 @@
             "Nombre": "Cerveza Importada caja 24u",
             "Precio": 20.0,
             "Cantidad": 3.0,
-            "Categoria": "Bebidas"
-        },
-        {
-            "Codigo": 115,
-            "Nombre": "Cerveza Cristal caja 24u",
-            "Precio": 24.0,
-            "Cantidad": 1.0,
             "Categoria": "Bebidas"
         },
         {
@@ -638,6 +645,13 @@
             "Categoria": "Café"
         },
         {
+            "Codigo": 339,
+            "Nombre": "Caja de 15 aceite 1L",
+            "Precio": 50.0,
+            "Cantidad": 20.0,
+            "Categoria": "Para la cocina"
+        },
+        {
             "Codigo": 353,
             "Nombre": "Barra chocolate con café",
             "Precio": 0.5,
@@ -949,7 +963,7 @@
             "Codigo": 421,
             "Nombre": "Frijol negro 1kg",
             "Precio": 2.5,
-            "Cantidad": 3.0,
+            "Cantidad": 33.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -984,7 +998,7 @@
             "Codigo": 15,
             "Nombre": "Picadillo cocinerito 400g",
             "Precio": 1.2,
-            "Cantidad": 66.0,
+            "Cantidad": 62.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1044,6 +1058,13 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
+            "Codigo": 446,
+            "Nombre": "Crakeñas 4 tacos mantequilla",
+            "Precio": 3.0,
+            "Cantidad": 27.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
             "Codigo": 447,
             "Nombre": "Pasta bocadito 500g",
             "Precio": 5.0,
@@ -1074,7 +1095,7 @@
         {
             "Codigo": 451,
             "Nombre": "Café Cubita 460g",
-            "Precio": 8.0,
+            "Precio": 7.0,
             "Cantidad": 40.0,
             "Categoria": "Café"
         },
@@ -1446,7 +1467,7 @@
             "Codigo": 545,
             "Nombre": "Refresco Havik 24 u surtido",
             "Precio": 16.0,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Bebidas"
         },
         {
