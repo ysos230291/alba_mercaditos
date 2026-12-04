@@ -472,7 +472,7 @@
         {
             "Codigo": 183,
             "Nombre": "Manzanas rojas bolsa 3lb",
-            "Precio": 8.0,
+            "Precio": 7.2,
             "Cantidad": 17.0,
             "Categoria": "Frutas frescas"
         },
@@ -1438,7 +1438,7 @@
         {
             "Codigo": 547,
             "Nombre": "Bolsa uvas rojas 2.2lb",
-            "Precio": 12.0,
+            "Precio": 11.0,
             "Cantidad": 20.0,
             "Categoria": "Frutas frescas"
         },
