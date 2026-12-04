@@ -17,8 +17,8 @@
         {
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
-            "Precio": 10.5,
-            "Cantidad": 8.0,
+            "Precio": 12.0,
+            "Cantidad": 1.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -32,21 +32,21 @@
             "Codigo": 11,
             "Nombre": "File de huevos 30u",
             "Precio": 4.8,
-            "Cantidad": 44.0,
+            "Cantidad": 36.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 16,
             "Nombre": "Picadillo de pollo condimentado 500g",
             "Precio": 1.4,
-            "Cantidad": 46.0,
+            "Cantidad": 36.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 20,
             "Nombre": "Salchichas 340g",
             "Precio": 1.8,
-            "Cantidad": 34.0,
+            "Cantidad": 23.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -172,7 +172,7 @@
             "Codigo": 76,
             "Nombre": "Azúcar blanca 1kg",
             "Precio": 1.9,
-            "Cantidad": 20.0,
+            "Cantidad": 19.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -221,7 +221,7 @@
             "Codigo": 88,
             "Nombre": "Arroz bolsa 1kg",
             "Precio": 1.4,
-            "Cantidad": 14.0,
+            "Cantidad": 6.0,
             "Categoria": "Básicos"
         },
         {
@@ -242,19 +242,12 @@
             "Codigo": 100,
             "Nombre": "Cake 3 leches y merengue",
             "Precio": 12.0,
-            "Cantidad": 1.0,
+            "Cantidad": 2.0,
             "Categoria": "Especiales para fiestas"
         },
         {
             "Codigo": 101,
             "Nombre": "Cake crema chocolate",
-            "Precio": 12.0,
-            "Cantidad": 2.0,
-            "Categoria": "Especiales para fiestas"
-        },
-        {
-            "Codigo": 102,
-            "Nombre": "Pizza familiar mixta",
             "Precio": 12.0,
             "Cantidad": 1.0,
             "Categoria": "Especiales para fiestas"
@@ -375,7 +368,7 @@
             "Codigo": 147,
             "Nombre": "Leche 1kg Lela",
             "Precio": 6.0,
-            "Cantidad": 24.0,
+            "Cantidad": 23.0,
             "Categoria": "Lácteos"
         },
         {
@@ -410,7 +403,7 @@
             "Codigo": 163,
             "Nombre": "Jabón de baño",
             "Precio": 0.55,
-            "Cantidad": 289.0,
+            "Cantidad": 287.0,
             "Categoria": "Aseo"
         },
         {
@@ -424,7 +417,7 @@
             "Codigo": 168,
             "Nombre": "Pasta Dental",
             "Precio": 1.0,
-            "Cantidad": 45.0,
+            "Cantidad": 44.0,
             "Categoria": "Aseo"
         },
         {
@@ -445,7 +438,7 @@
             "Codigo": 61,
             "Nombre": "Galleta Soda 7 tacos",
             "Precio": 3.0,
-            "Cantidad": 26.0,
+            "Cantidad": 25.0,
             "Categoria": "Confituras"
         },
         {
@@ -627,21 +620,21 @@
             "Codigo": 116,
             "Nombre": "Cerveza Bucanero caja 24u",
             "Precio": 24.0,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Bebidas"
         },
         {
             "Codigo": 327,
             "Nombre": "Detergente 1kg",
             "Precio": 2.5,
-            "Cantidad": 25.0,
+            "Cantidad": 23.0,
             "Categoria": "Aseo"
         },
         {
             "Codigo": 73,
             "Nombre": "Aceite 900ml",
             "Precio": 4.0,
-            "Cantidad": 78.0,
+            "Cantidad": 77.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -655,7 +648,7 @@
             "Codigo": 339,
             "Nombre": "Caja de 15 aceite 1L",
             "Precio": 50.0,
-            "Cantidad": 19.0,
+            "Cantidad": 18.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -697,7 +690,7 @@
             "Codigo": 360,
             "Nombre": "Mayonesa Celorrio 500g",
             "Precio": 4.0,
-            "Cantidad": 31.0,
+            "Cantidad": 30.0,
             "Categoria": "Confituras"
         },
         {
@@ -718,7 +711,7 @@
             "Codigo": 30,
             "Nombre": "Galletas Roundy  chocolate",
             "Precio": 0.9,
-            "Cantidad": 28.0,
+            "Cantidad": 27.0,
             "Categoria": "Confituras"
         },
         {
@@ -739,7 +732,7 @@
             "Codigo": 35,
             "Nombre": "Galletas Nikito dulce de leche",
             "Precio": 0.7,
-            "Cantidad": 35.0,
+            "Cantidad": 34.0,
             "Categoria": "Confituras"
         },
         {
@@ -900,7 +893,7 @@
             "Codigo": 401,
             "Nombre": "Sorbeto Nezca chocolate 80g",
             "Precio": 0.8,
-            "Cantidad": 15.0,
+            "Cantidad": 14.0,
             "Categoria": "Confituras"
         },
         {
@@ -921,7 +914,7 @@
             "Codigo": 407,
             "Nombre": "Refresco gaseado piñita 2L",
             "Precio": 3.3,
-            "Cantidad": 15.0,
+            "Cantidad": 13.0,
             "Categoria": "Bebidas"
         },
         {
@@ -998,7 +991,7 @@
             "Codigo": 15,
             "Nombre": "Picadillo cocinerito 400g",
             "Precio": 1.2,
-            "Cantidad": 95.0,
+            "Cantidad": 71.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1019,7 +1012,7 @@
             "Codigo": 438,
             "Nombre": "Jamón Vicky 4lb",
             "Precio": 7.0,
-            "Cantidad": 11.0,
+            "Cantidad": 7.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1418,7 +1411,7 @@
             "Codigo": 543,
             "Nombre": "Pierna de cerdo deshuesada 8.3 a 9lb",
             "Precio": 25.0,
-            "Cantidad": 7.0,
+            "Cantidad": 5.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1439,7 +1432,7 @@
             "Codigo": 546,
             "Nombre": "Pack 6 cervezas Presidente",
             "Precio": 5.5,
-            "Cantidad": 16.0,
+            "Cantidad": 15.0,
             "Categoria": "Bebidas"
         },
         {
