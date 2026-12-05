@@ -18,7 +18,14 @@
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
-            "Cantidad": 5.0,
+            "Cantidad": 25.0,
+            "Categoria": "Cárnicos y embutidos"
+        },
+        {
+            "Codigo": 6,
+            "Nombre": "Caja de pollo 40lb muslo y contramuslo a granel",
+            "Precio": 42.0,
+            "Cantidad": 4.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -32,7 +39,7 @@
             "Codigo": 16,
             "Nombre": "Picadillo de pollo condimentado 500g",
             "Precio": 1.4,
-            "Cantidad": 18.0,
+            "Cantidad": 54.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -361,7 +368,14 @@
             "Codigo": 147,
             "Nombre": "Leche 1kg Lela",
             "Precio": 6.0,
-            "Cantidad": 11.0,
+            "Cantidad": 51.0,
+            "Categoria": "Lácteos"
+        },
+        {
+            "Codigo": 155,
+            "Nombre": "Yogurt Yokey piña colada",
+            "Precio": 5.5,
+            "Cantidad": 8.0,
             "Categoria": "Lácteos"
         },
         {
@@ -459,7 +473,7 @@
             "Codigo": 182,
             "Nombre": "Frijol Colorado 1kg",
             "Precio": 2.2,
-            "Cantidad": 14.0,
+            "Cantidad": 74.0,
             "Categoria": "Básicos"
         },
         {
@@ -977,7 +991,7 @@
             "Codigo": 92,
             "Nombre": "Spaguettis 500g",
             "Precio": 1.2,
-            "Cantidad": 10.0,
+            "Cantidad": 90.0,
             "Categoria": "Básicos"
         },
         {
@@ -1166,7 +1180,7 @@
             "Codigo": 477,
             "Nombre": "Sardinas en tomate 155g",
             "Precio": 1.1,
-            "Cantidad": 35.0,
+            "Cantidad": 235.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1265,6 +1279,13 @@
             "Nombre": "Cerveza importada x unidad",
             "Precio": 1.0,
             "Cantidad": 61.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 514,
+            "Nombre": "Croqueta Vima pollo 500g",
+            "Precio": 4.5,
+            "Cantidad": 16.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
