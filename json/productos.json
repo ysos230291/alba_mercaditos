@@ -1420,6 +1420,13 @@
             "Precio": 4.5,
             "Cantidad": 8.0,
             "Categoria": "Para la cocina"
+        },
+        {
+            "Codigo": 549,
+            "Nombre": "Paca 30kg arroz",
+            "Precio": 40.0,
+            "Cantidad": 7.0,
+            "Categoria": "Básicos"
         }
     ],
     "remitentes": [
