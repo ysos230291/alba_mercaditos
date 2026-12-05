@@ -344,13 +344,6 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
-            "Codigo": 143,
-            "Nombre": "H.Club Reserva 1L",
-            "Precio": 15.0,
-            "Cantidad": 1.0,
-            "Categoria": "Bebidas"
-        },
-        {
             "Codigo": 144,
             "Nombre": "Crema Ruavieja 700ml",
             "Precio": 17.0,
@@ -753,7 +746,7 @@
             "Codigo": 64,
             "Nombre": "Cascos de naranja en almíbar 963g",
             "Precio": 10.0,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Confituras"
         },
         {
@@ -986,6 +979,13 @@
             "Precio": 1.2,
             "Cantidad": 10.0,
             "Categoria": "Básicos"
+        },
+        {
+            "Codigo": 438,
+            "Nombre": "Jamón Vicky 4lb",
+            "Precio": 7.0,
+            "Cantidad": 3.0,
+            "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 93,
