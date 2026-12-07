@@ -18,21 +18,21 @@
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
-            "Cantidad": 12.0,
+            "Cantidad": 11.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 6,
             "Nombre": "Caja de pollo 40lb muslo y contramuslo a granel",
             "Precio": 42.0,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 11,
             "Nombre": "File de huevos 30u",
             "Precio": 4.8,
-            "Cantidad": 15.0,
+            "Cantidad": 12.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -67,7 +67,7 @@
             "Codigo": 33,
             "Nombre": "Galletas María",
             "Precio": 1.0,
-            "Cantidad": 23.0,
+            "Cantidad": 21.0,
             "Categoria": "Confituras"
         },
         {
@@ -81,7 +81,7 @@
             "Codigo": 46,
             "Nombre": "Bombones 1kg",
             "Precio": 7.6,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Confituras"
         },
         {
@@ -113,17 +113,10 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
-            "Codigo": 59,
-            "Nombre": "Caja 24 dulces importados",
-            "Precio": 8.0,
-            "Cantidad": 2.0,
-            "Categoria": "Confituras"
-        },
-        {
             "Codigo": 62,
             "Nombre": "Galletas Crakeñas  mantequilla 324g",
             "Precio": 2.6,
-            "Cantidad": 23.0,
+            "Cantidad": 21.0,
             "Categoria": "Confituras"
         },
         {
@@ -207,7 +200,7 @@
             "Codigo": 87,
             "Nombre": "Frijol negro 1kg",
             "Precio": 2.0,
-            "Cantidad": 23.0,
+            "Cantidad": 21.0,
             "Categoria": "Básicos"
         },
         {
@@ -340,7 +333,7 @@
             "Codigo": 147,
             "Nombre": "Leche 1kg Lela",
             "Precio": 6.0,
-            "Cantidad": 47.0,
+            "Cantidad": 45.0,
             "Categoria": "Lácteos"
         },
         {
@@ -382,7 +375,7 @@
             "Codigo": 163,
             "Nombre": "Jabón de baño",
             "Precio": 0.55,
-            "Cantidad": 257.0,
+            "Cantidad": 249.0,
             "Categoria": "Aseo"
         },
         {
@@ -396,7 +389,7 @@
             "Codigo": 168,
             "Nombre": "Pasta Dental",
             "Precio": 1.0,
-            "Cantidad": 27.0,
+            "Cantidad": 25.0,
             "Categoria": "Aseo"
         },
         {
@@ -438,7 +431,7 @@
             "Codigo": 182,
             "Nombre": "Frijol Colorado 1kg",
             "Precio": 2.2,
-            "Cantidad": 72.0,
+            "Cantidad": 70.0,
             "Categoria": "Básicos"
         },
         {
@@ -466,7 +459,7 @@
             "Codigo": 193,
             "Nombre": "Jamonilla de res 340g",
             "Precio": 2.2,
-            "Cantidad": 16.0,
+            "Cantidad": 14.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -529,7 +522,7 @@
             "Codigo": 117,
             "Nombre": "Refresco cola lata x6",
             "Precio": 4.25,
-            "Cantidad": 13.0,
+            "Cantidad": 12.0,
             "Categoria": "Bebidas"
         },
         {
@@ -550,7 +543,7 @@
             "Codigo": 314,
             "Nombre": "Lata Butter Cookies",
             "Precio": 4.0,
-            "Cantidad": 9.0,
+            "Cantidad": 8.0,
             "Categoria": "Confituras"
         },
         {
@@ -564,7 +557,7 @@
             "Codigo": 148,
             "Nombre": "1/2 Queso Gouda",
             "Precio": 17.0,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Lácteos"
         },
         {
@@ -592,7 +585,7 @@
             "Codigo": 327,
             "Nombre": "Detergente 1kg",
             "Precio": 2.5,
-            "Cantidad": 9.0,
+            "Cantidad": 7.0,
             "Categoria": "Aseo"
         },
         {
@@ -655,14 +648,14 @@
             "Codigo": 360,
             "Nombre": "Mayonesa Celorrio 500g",
             "Precio": 4.0,
-            "Cantidad": 28.0,
+            "Cantidad": 27.0,
             "Categoria": "Confituras"
         },
         {
             "Codigo": 361,
             "Nombre": "Nutella Ferrero 400g",
             "Precio": 7.2,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Confituras"
         },
         {
@@ -697,7 +690,7 @@
             "Codigo": 35,
             "Nombre": "Galletas Nikito dulce de leche",
             "Precio": 0.7,
-            "Cantidad": 34.0,
+            "Cantidad": 30.0,
             "Categoria": "Confituras"
         },
         {
@@ -921,7 +914,7 @@
             "Codigo": 425,
             "Nombre": "Aceite de girasol 1L",
             "Precio": 4.5,
-            "Cantidad": 117.0,
+            "Cantidad": 115.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -935,15 +928,8 @@
             "Codigo": 15,
             "Nombre": "Picadillo cocinerito 400g",
             "Precio": 1.2,
-            "Cantidad": 45.0,
+            "Cantidad": 38.0,
             "Categoria": "Cárnicos y embutidos"
-        },
-        {
-            "Codigo": 436,
-            "Nombre": "Caja 14 sorbetos Bauducco chocolate",
-            "Precio": 4.0,
-            "Cantidad": 1.0,
-            "Categoria": "Confituras"
         },
         {
             "Codigo": 92,
@@ -963,7 +949,7 @@
             "Codigo": 93,
             "Nombre": "Fideos 500g",
             "Precio": 1.1,
-            "Cantidad": 74.0,
+            "Cantidad": 70.0,
             "Categoria": "Básicos"
         },
         {
@@ -1334,7 +1320,7 @@
             "Codigo": 543,
             "Nombre": "Pierna de cerdo deshuesada 8.3 a 9lb",
             "Precio": 25.0,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1369,7 +1355,7 @@
             "Codigo": 549,
             "Nombre": "Paca 30kg arroz",
             "Precio": 40.0,
-            "Cantidad": 6.0,
+            "Cantidad": 5.0,
             "Categoria": "Básicos"
         }
     ],
