@@ -18,35 +18,35 @@
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
-            "Cantidad": 11.0,
+            "Cantidad": 9.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 6,
             "Nombre": "Caja de pollo 40lb muslo y contramuslo a granel",
             "Precio": 42.0,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 11,
             "Nombre": "File de huevos 30u",
             "Precio": 4.8,
-            "Cantidad": 12.0,
+            "Cantidad": 7.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 16,
             "Nombre": "Picadillo de pollo condimentado 500g",
             "Precio": 1.4,
-            "Cantidad": 45.0,
+            "Cantidad": 41.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 20,
             "Nombre": "Salchichas 340g",
             "Precio": 1.8,
-            "Cantidad": 9.0,
+            "Cantidad": 6.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -81,7 +81,7 @@
             "Codigo": 46,
             "Nombre": "Bombones 1kg",
             "Precio": 7.6,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Confituras"
         },
         {
@@ -130,7 +130,7 @@
             "Codigo": 65,
             "Nombre": "Pasta de bocaditos 500g",
             "Precio": 4.6,
-            "Cantidad": 23.0,
+            "Cantidad": 22.0,
             "Categoria": "Confituras"
         },
         {
@@ -144,7 +144,7 @@
             "Codigo": 70,
             "Nombre": "Café La LLave 284g",
             "Precio": 7.5,
-            "Cantidad": 33.0,
+            "Cantidad": 29.0,
             "Categoria": "Café"
         },
         {
@@ -172,7 +172,7 @@
             "Codigo": 78,
             "Nombre": "Vino seco 1L",
             "Precio": 0.8,
-            "Cantidad": 26.0,
+            "Cantidad": 25.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -242,7 +242,7 @@
             "Codigo": 107,
             "Nombre": "Caja 24 Compotas 90g manzana ",
             "Precio": 20.0,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Bebidas"
         },
         {
@@ -333,14 +333,14 @@
             "Codigo": 147,
             "Nombre": "Leche 1kg Lela",
             "Precio": 6.0,
-            "Cantidad": 45.0,
+            "Cantidad": 40.0,
             "Categoria": "Lácteos"
         },
         {
             "Codigo": 155,
             "Nombre": "Yogurt Yokey piña colada",
             "Precio": 5.5,
-            "Cantidad": 4.0,
+            "Cantidad": 2.0,
             "Categoria": "Lácteos"
         },
         {
@@ -417,7 +417,7 @@
             "Codigo": 176,
             "Nombre": "Jamonilla de pollo lata 340g",
             "Precio": 2.2,
-            "Cantidad": 21.0,
+            "Cantidad": 15.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -473,7 +473,7 @@
             "Codigo": 222,
             "Nombre": "Blister Agua 500ml x12",
             "Precio": 7.0,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Bebidas"
         },
         {
@@ -512,13 +512,6 @@
             "Categoria": "Confituras"
         },
         {
-            "Codigo": 282,
-            "Nombre": "Mermelada de mango 3.2 Kg",
-            "Precio": 6.0,
-            "Cantidad": 1.0,
-            "Categoria": "Confituras"
-        },
-        {
             "Codigo": 117,
             "Nombre": "Refresco cola lata x6",
             "Precio": 4.25,
@@ -536,7 +529,7 @@
             "Codigo": 313,
             "Nombre": "Croquetas pollo Vima 500g",
             "Precio": 4.2,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -648,7 +641,7 @@
             "Codigo": 360,
             "Nombre": "Mayonesa Celorrio 500g",
             "Precio": 4.0,
-            "Cantidad": 27.0,
+            "Cantidad": 26.0,
             "Categoria": "Confituras"
         },
         {
@@ -809,7 +802,7 @@
             "Codigo": 390,
             "Nombre": "Natilla chocolate 40g",
             "Precio": 0.7,
-            "Cantidad": 48.0,
+            "Cantidad": 44.0,
             "Categoria": "Confituras"
         },
         {
@@ -846,13 +839,6 @@
             "Precio": 2.0,
             "Cantidad": 7.0,
             "Categoria": "Básicos"
-        },
-        {
-            "Codigo": 407,
-            "Nombre": "Refresco gaseado piñita 2L",
-            "Precio": 3.3,
-            "Cantidad": 7.0,
-            "Categoria": "Bebidas"
         },
         {
             "Codigo": 411,
@@ -939,24 +925,17 @@
             "Categoria": "Básicos"
         },
         {
-            "Codigo": 438,
-            "Nombre": "Jamón Vicky 4lb",
-            "Precio": 7.0,
-            "Cantidad": 2.0,
-            "Categoria": "Cárnicos y embutidos"
-        },
-        {
             "Codigo": 93,
             "Nombre": "Fideos 500g",
             "Precio": 1.1,
-            "Cantidad": 70.0,
+            "Cantidad": 66.0,
             "Categoria": "Básicos"
         },
         {
             "Codigo": 52,
             "Nombre": "Barra de guayaba Conchita",
             "Precio": 1.8,
-            "Cantidad": 19.0,
+            "Cantidad": 11.0,
             "Categoria": "Confituras"
         },
         {
@@ -1355,7 +1334,7 @@
             "Codigo": 549,
             "Nombre": "Paca 30kg arroz",
             "Precio": 40.0,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Básicos"
         }
     ],
@@ -1947,6 +1926,66 @@
             "Nombre": "Iralde",
             "Apellidos": "Pereda",
             "Telefono": "+12394505333"
+        },
+        {
+            "Id": 99,
+            "Nombre": "Neisys",
+            "Apellidos": "Rodríguez Puentes",
+            "Telefono": "+5355239934"
+        },
+        {
+            "Id": 100,
+            "Nombre": "Ismel",
+            "Apellidos": "Fernamdez",
+            "Telefono": "+17542693880"
+        },
+        {
+            "Id": 101,
+            "Nombre": "Ismel",
+            "Apellidos": "Fernandez",
+            "Telefono": "+17542693880"
+        },
+        {
+            "Id": 102,
+            "Nombre": "Joseph",
+            "Apellidos": "Fonte",
+            "Telefono": "+17864445900"
+        },
+        {
+            "Id": 103,
+            "Nombre": "Dunia",
+            "Apellidos": "Bencomo",
+            "Telefono": "+17863667045"
+        },
+        {
+            "Id": 104,
+            "Nombre": "Ever",
+            "Apellidos": "Diez",
+            "Telefono": "+17867223551"
+        },
+        {
+            "Id": 105,
+            "Nombre": "Yuddyt",
+            "Apellidos": "De Armas",
+            "Telefono": "+13462449016"
+        },
+        {
+            "Id": 106,
+            "Nombre": "lazaro ramirez",
+            "Apellidos": "Reina",
+            "Telefono": "+535350367530"
+        },
+        {
+            "Id": 107,
+            "Nombre": "lazaro ramirez",
+            "Apellidos": "Reina",
+            "Telefono": "+535614551434"
+        },
+        {
+            "Id": 108,
+            "Nombre": "daikel",
+            "Apellidos": "Orama reyes",
+            "Telefono": "+14696239572"
         }
     ],
     "receptores": [
@@ -2943,6 +2982,62 @@
             "Apellidos": "Martinez Rodriguez",
             "Telefono": "+5353747099",
             "Direccion": "Km 5 Carretera a la coloma al lado de la fábrica d"
+        },
+        {
+            "Id": 143,
+            "Nombre": "Belkis",
+            "Apellidos": "Paez",
+            "Telefono": "+5353311191",
+            "Direccion": "Volcan #61"
+        },
+        {
+            "Id": 144,
+            "Nombre": "Jose Manuel",
+            "Apellidos": "Rodríguez",
+            "Telefono": "+5355239934",
+            "Direccion": "Calle B reparto Orlando Jerez #27"
+        },
+        {
+            "Id": 145,
+            "Nombre": "yusmila",
+            "Apellidos": "Trujillo",
+            "Telefono": "+5358923992",
+            "Direccion": "Calle 25 final # 1002 A Puerta de Golpe"
+        },
+        {
+            "Id": 146,
+            "Nombre": "Ailianis",
+            "Apellidos": "Hernandez Gonzalez",
+            "Telefono": "+5355624680",
+            "Direccion": "Kilómetro 7 carretera a Viñales"
+        },
+        {
+            "Id": 147,
+            "Nombre": "yusnelys",
+            "Apellidos": "Rivero Martínez",
+            "Telefono": "+5358203162",
+            "Direccion": "Antonio tarafa # 212 entre 28 de septiembre y 8 de"
+        },
+        {
+            "Id": 148,
+            "Nombre": "Naida Rosa",
+            "Apellidos": "Garcia Rivera",
+            "Telefono": "+5353031720",
+            "Direccion": "Calle 1ro de Enero 9_ B entre Colon y Indalecio So"
+        },
+        {
+            "Id": 149,
+            "Nombre": "Ismely de la Caridad",
+            "Apellidos": "Martínez Llano",
+            "Telefono": "+535355292672",
+            "Direccion": "Calle Frank País #223 E E/ Calle Antonio Guiteras "
+        },
+        {
+            "Id": 150,
+            "Nombre": "dainelys",
+            "Apellidos": "Orama peñas",
+            "Telefono": "+5351365625",
+            "Direccion": "Km 1 carretera a gramales"
         }
     ]
 }
