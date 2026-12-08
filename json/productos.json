@@ -211,6 +211,13 @@
             "Categoria": "Básicos"
         },
         {
+            "Codigo": 88,
+            "Nombre": "Arroz bolsa 1kg",
+            "Precio": 1.4,
+            "Cantidad": 32.0,
+            "Categoria": "Básicos"
+        },
+        {
             "Codigo": 99,
             "Nombre": "Cake relleno cuquita cover merengue",
             "Precio": 12.0,
@@ -444,7 +451,7 @@
         {
             "Codigo": 183,
             "Nombre": "Manzanas rojas bolsa 3lb",
-            "Precio": 7.2,
+            "Precio": 8.0,
             "Cantidad": 11.0,
             "Categoria": "Frutas frescas"
         },
@@ -1319,7 +1326,7 @@
         {
             "Codigo": 547,
             "Nombre": "Bolsa uvas rojas 2.2lb",
-            "Precio": 11.0,
+            "Precio": 12.0,
             "Cantidad": 13.0,
             "Categoria": "Frutas frescas"
         },
@@ -1334,7 +1341,7 @@
             "Codigo": 549,
             "Nombre": "Paca 30kg arroz",
             "Precio": 40.0,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Básicos"
         }
     ],
