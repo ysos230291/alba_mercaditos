@@ -67,7 +67,7 @@
             "Codigo": 33,
             "Nombre": "Galletas María",
             "Precio": 1.0,
-            "Cantidad": 23.0,
+            "Cantidad": 21.0,
             "Categoria": "Confituras"
         },
         {
@@ -123,7 +123,7 @@
             "Codigo": 62,
             "Nombre": "Galletas Crakeñas  mantequilla 324g",
             "Precio": 2.6,
-            "Cantidad": 23.0,
+            "Cantidad": 21.0,
             "Categoria": "Confituras"
         },
         {
@@ -216,13 +216,6 @@
             "Precio": 1.4,
             "Cantidad": 32.0,
             "Categoria": "Básicos"
-        },
-        {
-            "Codigo": 99,
-            "Nombre": "Cake relleno cuquita cover merengue",
-            "Precio": 12.0,
-            "Cantidad": 2.0,
-            "Categoria": "Especiales para fiestas"
         },
         {
             "Codigo": 100,
@@ -340,7 +333,7 @@
             "Codigo": 145,
             "Nombre": "Leche condensada 390g",
             "Precio": 1.4,
-            "Cantidad": 25.0,
+            "Cantidad": 23.0,
             "Categoria": "Lácteos"
         },
         {
@@ -466,7 +459,7 @@
             "Codigo": 190,
             "Nombre": "Lata melocotón almíbar 425g",
             "Precio": 2.8,
-            "Cantidad": 7.0,
+            "Cantidad": 6.0,
             "Categoria": "Confituras"
         },
         {
@@ -494,7 +487,7 @@
             "Codigo": 103,
             "Nombre": "Pizza familiar especial de queso",
             "Precio": 10.0,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Especiales para fiestas"
         },
         {
@@ -522,14 +515,14 @@
             "Codigo": 267,
             "Nombre": "Membrillo La Conchita 500g",
             "Precio": 2.2,
-            "Cantidad": 9.0,
+            "Cantidad": 8.0,
             "Categoria": "Confituras"
         },
         {
             "Codigo": 117,
             "Nombre": "Refresco cola lata x6",
             "Precio": 4.25,
-            "Cantidad": 12.0,
+            "Cantidad": 10.0,
             "Categoria": "Bebidas"
         },
         {
@@ -550,7 +543,7 @@
             "Codigo": 314,
             "Nombre": "Lata Butter Cookies",
             "Precio": 4.0,
-            "Cantidad": 8.0,
+            "Cantidad": 7.0,
             "Categoria": "Confituras"
         },
         {
@@ -624,13 +617,6 @@
             "Categoria": "Confituras"
         },
         {
-            "Codigo": 355,
-            "Nombre": "Barra de chocolate con galletas",
-            "Precio": 0.5,
-            "Cantidad": 6.0,
-            "Categoria": "Confituras"
-        },
-        {
             "Codigo": 356,
             "Nombre": "Barra de chocolate con avellanas",
             "Precio": 0.5,
@@ -648,7 +634,7 @@
             "Codigo": 359,
             "Nombre": "Malta morena pack 6u",
             "Precio": 4.5,
-            "Cantidad": 6.0,
+            "Cantidad": 4.0,
             "Categoria": "Bebidas"
         },
         {
@@ -676,7 +662,7 @@
             "Codigo": 30,
             "Nombre": "Galletas Roundy  chocolate",
             "Precio": 0.9,
-            "Cantidad": 27.0,
+            "Cantidad": 25.0,
             "Categoria": "Confituras"
         },
         {
@@ -690,7 +676,7 @@
             "Codigo": 34,
             "Nombre": "Galletas Nikito fresa",
             "Precio": 0.7,
-            "Cantidad": 26.0,
+            "Cantidad": 24.0,
             "Categoria": "Confituras"
         },
         {
@@ -890,13 +876,6 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
-            "Codigo": 423,
-            "Nombre": "Mermelada de mango 3kg",
-            "Precio": 7.0,
-            "Cantidad": 1.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
             "Codigo": 424,
             "Nombre": "mermelada de guayaba 3kg",
             "Precio": 7.0,
@@ -925,13 +904,6 @@
             "Categoria": "Cárnicos y embutidos"
         },
         {
-            "Codigo": 436,
-            "Nombre": "Caja 14 sorbetos Bauducco chocolate",
-            "Precio": 4.0,
-            "Cantidad": 1.0,
-            "Categoria": "Confituras"
-        },
-        {
             "Codigo": 92,
             "Nombre": "Spaguettis 500g",
             "Precio": 1.2,
@@ -949,7 +921,7 @@
             "Codigo": 52,
             "Nombre": "Barra de guayaba Conchita",
             "Precio": 1.8,
-            "Cantidad": 11.0,
+            "Cantidad": 10.0,
             "Categoria": "Confituras"
         },
         {
