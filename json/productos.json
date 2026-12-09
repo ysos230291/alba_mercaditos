@@ -15,6 +15,13 @@
             "Categoria": "Cárnicos y embutidos"
         },
         {
+            "Codigo": 4,
+            "Nombre": "Lomo deshuesado 3lb",
+            "Precio": 9.0,
+            "Cantidad": 5.0,
+            "Categoria": "Cárnicos y embutidos"
+        },
+        {
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
