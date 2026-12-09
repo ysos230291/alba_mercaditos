@@ -4,35 +4,35 @@
             "Codigo": 1,
             "Nombre": "Chuletas de cerdo con grasa y hueso 5lb",
             "Precio": 12.0,
-            "Cantidad": 5.0,
+            "Cantidad": 3.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 2,
             "Nombre": "Costillas de cerdo con piel, 5lb",
             "Precio": 12.0,
-            "Cantidad": 4.0,
+            "Cantidad": 2.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
-            "Cantidad": 4.0,
+            "Cantidad": 16.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 6,
             "Nombre": "Caja de pollo 40lb muslo y contramuslo a granel",
             "Precio": 42.0,
-            "Cantidad": 1.0,
+            "Cantidad": 7.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 11,
             "Nombre": "File de huevos 30u",
             "Precio": 4.8,
-            "Cantidad": 2.0,
+            "Cantidad": 7.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -46,7 +46,7 @@
             "Codigo": 20,
             "Nombre": "Salchichas 340g",
             "Precio": 1.8,
-            "Cantidad": 55.0,
+            "Cantidad": 53.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -207,14 +207,14 @@
             "Codigo": 87,
             "Nombre": "Frijol negro 1kg",
             "Precio": 2.0,
-            "Cantidad": 21.0,
+            "Cantidad": 20.0,
             "Categoria": "Básicos"
         },
         {
             "Codigo": 88,
             "Nombre": "Arroz bolsa 1kg",
             "Precio": 1.4,
-            "Cantidad": 31.0,
+            "Cantidad": 26.0,
             "Categoria": "Básicos"
         },
         {
@@ -340,7 +340,7 @@
             "Codigo": 147,
             "Nombre": "Leche 1kg Lela",
             "Precio": 6.0,
-            "Cantidad": 34.0,
+            "Cantidad": 33.0,
             "Categoria": "Lácteos"
         },
         {
@@ -545,6 +545,13 @@
             "Precio": 20.0,
             "Cantidad": 9.0,
             "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 25,
+            "Nombre": "Paquete de 10 colas de langosta",
+            "Precio": 16.0,
+            "Cantidad": 2.0,
+            "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 327,
@@ -844,7 +851,7 @@
             "Codigo": 425,
             "Nombre": "Aceite de girasol 1L",
             "Precio": 4.5,
-            "Cantidad": 111.0,
+            "Cantidad": 109.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -858,7 +865,7 @@
             "Codigo": 15,
             "Nombre": "Picadillo cocinerito 400g",
             "Precio": 1.2,
-            "Cantidad": 37.0,
+            "Cantidad": 35.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -928,7 +935,7 @@
             "Codigo": 449,
             "Nombre": "Café Villa Rica 250g",
             "Precio": 4.8,
-            "Cantidad": 10.0,
+            "Cantidad": 9.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -1040,7 +1047,7 @@
             "Codigo": 477,
             "Nombre": "Sardinas en tomate 155g",
             "Precio": 1.1,
-            "Cantidad": 227.0,
+            "Cantidad": 225.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1117,7 +1124,7 @@
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado 2.5lb",
             "Precio": 7.5,
-            "Cantidad": 49.0,
+            "Cantidad": 48.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
