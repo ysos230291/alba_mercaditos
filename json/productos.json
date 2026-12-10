@@ -32,7 +32,7 @@
             "Codigo": 6,
             "Nombre": "Caja de pollo 40lb muslo y contramuslo a granel",
             "Precio": 42.0,
-            "Cantidad": 7.0,
+            "Cantidad": 3.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -53,7 +53,7 @@
             "Codigo": 20,
             "Nombre": "Salchichas 340g",
             "Precio": 1.8,
-            "Cantidad": 53.0,
+            "Cantidad": 52.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -74,7 +74,7 @@
             "Codigo": 33,
             "Nombre": "Galletas María",
             "Precio": 1.0,
-            "Cantidad": 21.0,
+            "Cantidad": 11.0,
             "Categoria": "Confituras"
         },
         {
@@ -95,14 +95,7 @@
             "Codigo": 48,
             "Nombre": "Gelatina Piña 85g",
             "Precio": 0.7,
-            "Cantidad": 58.0,
-            "Categoria": "Confituras"
-        },
-        {
-            "Codigo": 54,
-            "Nombre": "Lata 3kg fresas en almíbar",
-            "Precio": 7.5,
-            "Cantidad": 1.0,
+            "Cantidad": 54.0,
             "Categoria": "Confituras"
         },
         {
@@ -158,7 +151,7 @@
             "Codigo": 70,
             "Nombre": "Café La LLave 284g",
             "Precio": 7.5,
-            "Cantidad": 24.0,
+            "Cantidad": 16.0,
             "Categoria": "Café"
         },
         {
@@ -173,6 +166,13 @@
             "Nombre": "Pqt de sal 1kg",
             "Precio": 0.8,
             "Cantidad": 12.0,
+            "Categoria": "Para la cocina"
+        },
+        {
+            "Codigo": 76,
+            "Nombre": "Azúcar blanca 1kg",
+            "Precio": 1.9,
+            "Cantidad": 19.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -298,14 +298,14 @@
             "Codigo": 120,
             "Nombre": "Refresco lata mate X6",
             "Precio": 4.25,
-            "Cantidad": 13.0,
+            "Cantidad": 12.0,
             "Categoria": "Bebidas"
         },
         {
             "Codigo": 121,
             "Nombre": "Refresco lata piñita X6",
             "Precio": 4.25,
-            "Cantidad": 22.0,
+            "Cantidad": 21.0,
             "Categoria": "Bebidas"
         },
         {
@@ -347,7 +347,7 @@
             "Codigo": 147,
             "Nombre": "Leche 1kg Lela",
             "Precio": 6.0,
-            "Cantidad": 33.0,
+            "Cantidad": 30.0,
             "Categoria": "Lácteos"
         },
         {
@@ -375,7 +375,7 @@
             "Codigo": 163,
             "Nombre": "Jabón de baño",
             "Precio": 0.55,
-            "Cantidad": 245.0,
+            "Cantidad": 235.0,
             "Categoria": "Aseo"
         },
         {
@@ -389,7 +389,7 @@
             "Codigo": 168,
             "Nombre": "Pasta Dental",
             "Precio": 1.0,
-            "Cantidad": 21.0,
+            "Cantidad": 19.0,
             "Categoria": "Aseo"
         },
         {
@@ -438,14 +438,14 @@
             "Codigo": 183,
             "Nombre": "Manzanas rojas bolsa 3lb",
             "Precio": 8.0,
-            "Cantidad": 8.0,
+            "Cantidad": 3.0,
             "Categoria": "Frutas frescas"
         },
         {
             "Codigo": 189,
             "Nombre": "Lata fresas  en almíbar 425g",
             "Precio": 2.8,
-            "Cantidad": 9.0,
+            "Cantidad": 4.0,
             "Categoria": "Confituras"
         },
         {
@@ -543,7 +543,7 @@
             "Codigo": 148,
             "Nombre": "1/2 Queso Gouda",
             "Precio": 17.0,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Lácteos"
         },
         {
@@ -564,7 +564,7 @@
             "Codigo": 327,
             "Nombre": "Detergente 1kg",
             "Precio": 2.5,
-            "Cantidad": 7.0,
+            "Cantidad": 5.0,
             "Categoria": "Aseo"
         },
         {
@@ -662,7 +662,7 @@
             "Codigo": 35,
             "Nombre": "Galletas Nikito dulce de leche",
             "Precio": 0.7,
-            "Cantidad": 30.0,
+            "Cantidad": 28.0,
             "Categoria": "Confituras"
         },
         {
@@ -676,7 +676,7 @@
             "Codigo": 64,
             "Nombre": "Cascos de naranja en almíbar 963g",
             "Precio": 10.0,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Confituras"
         },
         {
@@ -753,14 +753,14 @@
             "Codigo": 377,
             "Nombre": "Natilla Caramelo 40g",
             "Precio": 0.7,
-            "Cantidad": 31.0,
+            "Cantidad": 30.0,
             "Categoria": "Confituras"
         },
         {
             "Codigo": 378,
             "Nombre": "Natilla fresa 40g",
             "Precio": 0.7,
-            "Cantidad": 38.0,
+            "Cantidad": 36.0,
             "Categoria": "Confituras"
         },
         {
@@ -862,17 +862,10 @@
             "Categoria": "Para la cocina"
         },
         {
-            "Codigo": 283,
-            "Nombre": "Mermelada de guayaba 3.2Kg",
-            "Precio": 6.0,
-            "Cantidad": 3.0,
-            "Categoria": "Confituras"
-        },
-        {
             "Codigo": 15,
             "Nombre": "Picadillo cocinerito 400g",
             "Precio": 1.2,
-            "Cantidad": 35.0,
+            "Cantidad": 25.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1082,14 +1075,14 @@
             "Codigo": 494,
             "Nombre": "Néctar La Estancia melocotón 27u",
             "Precio": 15.0,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Bebidas"
         },
         {
             "Codigo": 495,
             "Nombre": "Azúcar blanca 1kg",
             "Precio": 2.2,
-            "Cantidad": 43.0,
+            "Cantidad": 23.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -1159,7 +1152,7 @@
             "Codigo": 515,
             "Nombre": "Chuletas de cerdo 5lb",
             "Precio": 14.0,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -1247,13 +1240,6 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
-            "Codigo": 545,
-            "Nombre": "Refresco Havik 24 u surtido",
-            "Precio": 16.0,
-            "Cantidad": 3.0,
-            "Categoria": "Bebidas"
-        },
-        {
             "Codigo": 546,
             "Nombre": "Pack 6 cervezas Presidente",
             "Precio": 5.5,
@@ -1264,7 +1250,7 @@
             "Codigo": 547,
             "Nombre": "Bolsa uvas rojas 2.2lb",
             "Precio": 12.0,
-            "Cantidad": 12.0,
+            "Cantidad": 1.0,
             "Categoria": "Frutas frescas"
         },
         {
