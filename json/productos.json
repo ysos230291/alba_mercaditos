@@ -18,14 +18,14 @@
             "Codigo": 4,
             "Nombre": "Lomo deshuesado 3lb",
             "Precio": 9.0,
-            "Cantidad": 5.0,
+            "Cantidad": 3.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
-            "Cantidad": 16.0,
+            "Cantidad": 15.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -39,21 +39,21 @@
             "Codigo": 11,
             "Nombre": "File de huevos 30u",
             "Precio": 4.8,
-            "Cantidad": 7.0,
+            "Cantidad": 3.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 16,
             "Nombre": "Picadillo de pollo condimentado 500g",
             "Precio": 1.4,
-            "Cantidad": 20.0,
+            "Cantidad": 18.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 20,
             "Nombre": "Salchichas 340g",
             "Precio": 1.8,
-            "Cantidad": 52.0,
+            "Cantidad": 50.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -81,7 +81,7 @@
             "Codigo": 45,
             "Nombre": "Caramelos blandos 100u",
             "Precio": 2.5,
-            "Cantidad": 14.0,
+            "Cantidad": 13.0,
             "Categoria": "Confituras"
         },
         {
@@ -113,13 +113,6 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
-            "Codigo": 59,
-            "Nombre": "Caja 24 dulces importados",
-            "Precio": 8.0,
-            "Cantidad": 2.0,
-            "Categoria": "Confituras"
-        },
-        {
             "Codigo": 62,
             "Nombre": "Galletas Crakeñas  mantequilla 324g",
             "Precio": 2.6,
@@ -130,14 +123,14 @@
             "Codigo": 63,
             "Nombre": "Galletas Crakeñas soda 324g",
             "Precio": 2.6,
-            "Cantidad": 18.0,
+            "Cantidad": 17.0,
             "Categoria": "Confituras"
         },
         {
             "Codigo": 65,
             "Nombre": "Pasta de bocaditos 500g",
             "Precio": 4.6,
-            "Cantidad": 20.0,
+            "Cantidad": 19.0,
             "Categoria": "Confituras"
         },
         {
@@ -172,7 +165,7 @@
             "Codigo": 76,
             "Nombre": "Azúcar blanca 1kg",
             "Precio": 1.9,
-            "Cantidad": 19.0,
+            "Cantidad": 18.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -278,6 +271,13 @@
             "Nombre": "Cerveza Importada caja 24u",
             "Precio": 20.0,
             "Cantidad": 2.0,
+            "Categoria": "Bebidas"
+        },
+        {
+            "Codigo": 115,
+            "Nombre": "Cerveza Cristal caja 24u",
+            "Precio": 24.0,
+            "Cantidad": 3.0,
             "Categoria": "Bebidas"
         },
         {
@@ -417,7 +417,7 @@
             "Codigo": 176,
             "Nombre": "Jamonilla de pollo lata 340g",
             "Precio": 2.2,
-            "Cantidad": 15.0,
+            "Cantidad": 13.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -459,15 +459,8 @@
             "Codigo": 193,
             "Nombre": "Jamonilla de res 340g",
             "Precio": 2.2,
-            "Cantidad": 14.0,
+            "Cantidad": 13.0,
             "Categoria": "Cárnicos y embutidos"
-        },
-        {
-            "Codigo": 198,
-            "Nombre": "Saco de Carbón 15Kg",
-            "Precio": 7.0,
-            "Cantidad": 3.0,
-            "Categoria": "Útiles para el hogar"
         },
         {
             "Codigo": 222,
@@ -529,7 +522,7 @@
             "Codigo": 314,
             "Nombre": "Lata Butter Cookies",
             "Precio": 4.0,
-            "Cantidad": 7.0,
+            "Cantidad": 6.0,
             "Categoria": "Confituras"
         },
         {
@@ -538,13 +531,6 @@
             "Precio": 6.0,
             "Cantidad": 18.0,
             "Categoria": "Confituras"
-        },
-        {
-            "Codigo": 148,
-            "Nombre": "1/2 Queso Gouda",
-            "Precio": 17.0,
-            "Cantidad": 1.0,
-            "Categoria": "Lácteos"
         },
         {
             "Codigo": 319,
@@ -571,7 +557,7 @@
             "Codigo": 73,
             "Nombre": "Aceite 900ml",
             "Precio": 4.0,
-            "Cantidad": 66.0,
+            "Cantidad": 65.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -608,13 +594,6 @@
             "Precio": 0.5,
             "Cantidad": 13.0,
             "Categoria": "Confituras"
-        },
-        {
-            "Codigo": 359,
-            "Nombre": "Malta morena pack 6u",
-            "Precio": 4.5,
-            "Cantidad": 1.0,
-            "Categoria": "Bebidas"
         },
         {
             "Codigo": 360,
@@ -690,7 +669,7 @@
             "Codigo": 368,
             "Nombre": "Sorbeticos mini de fresa 200g",
             "Precio": 1.8,
-            "Cantidad": 75.0,
+            "Cantidad": 74.0,
             "Categoria": "Confituras"
         },
         {
@@ -991,7 +970,7 @@
             "Codigo": 458,
             "Nombre": "Cerveza Cristal 24u",
             "Precio": 25.0,
-            "Cantidad": 12.0,
+            "Cantidad": 8.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -1070,13 +1049,6 @@
             "Precio": 3.5,
             "Cantidad": 13.0,
             "Categoria": "Para la cocina"
-        },
-        {
-            "Codigo": 494,
-            "Nombre": "Néctar La Estancia melocotón 27u",
-            "Precio": 15.0,
-            "Cantidad": 3.0,
-            "Categoria": "Bebidas"
         },
         {
             "Codigo": 495,
