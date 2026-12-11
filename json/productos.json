@@ -36,13 +36,6 @@
             "Categoria": "Cárnicos y embutidos"
         },
         {
-            "Codigo": 11,
-            "Nombre": "File de huevos 30u",
-            "Precio": 4.8,
-            "Cantidad": 3.0,
-            "Categoria": "Cárnicos y embutidos"
-        },
-        {
             "Codigo": 16,
             "Nombre": "Picadillo de pollo condimentado 500g",
             "Precio": 1.4,
@@ -218,6 +211,20 @@
             "Categoria": "Básicos"
         },
         {
+            "Codigo": 94,
+            "Nombre": "Sopa pollo instantánea",
+            "Precio": 0.6,
+            "Cantidad": 53.0,
+            "Categoria": "Básicos"
+        },
+        {
+            "Codigo": 95,
+            "Nombre": "Sopa res instantánea",
+            "Precio": 0.6,
+            "Cantidad": 60.0,
+            "Categoria": "Básicos"
+        },
+        {
             "Codigo": 100,
             "Nombre": "Cake 3 leches y merengue",
             "Precio": 12.0,
@@ -351,6 +358,27 @@
             "Categoria": "Lácteos"
         },
         {
+            "Codigo": 152,
+            "Nombre": "Yogurt Yokey fresa",
+            "Precio": 5.2,
+            "Cantidad": 9.0,
+            "Categoria": "Lácteos"
+        },
+        {
+            "Codigo": 153,
+            "Nombre": "Yogurt Yokey natural con azúcar",
+            "Precio": 5.2,
+            "Cantidad": 9.0,
+            "Categoria": "Lácteos"
+        },
+        {
+            "Codigo": 155,
+            "Nombre": "Yogurt Yokey piña colada",
+            "Precio": 5.2,
+            "Cantidad": 9.0,
+            "Categoria": "Lácteos"
+        },
+        {
             "Codigo": 157,
             "Nombre": "Set 4 vasitos yogurt fresa",
             "Precio": 2.5,
@@ -418,6 +446,13 @@
             "Nombre": "Jamonilla de pollo lata 340g",
             "Precio": 2.2,
             "Cantidad": 13.0,
+            "Categoria": "Cárnicos y embutidos"
+        },
+        {
+            "Codigo": 177,
+            "Nombre": "Tubo de chorizo aprox 2lb",
+            "Precio": 2.5,
+            "Cantidad": 7.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -869,6 +904,13 @@
             "Categoria": "Confituras"
         },
         {
+            "Codigo": 439,
+            "Nombre": "Carne rusa lata 450g",
+            "Precio": 2.0,
+            "Cantidad": 48.0,
+            "Categoria": "Cárnicos y embutidos"
+        },
+        {
             "Codigo": 440,
             "Nombre": "Ketshup 310g",
             "Precio": 2.0,
@@ -1238,6 +1280,69 @@
             "Precio": 40.0,
             "Cantidad": 3.0,
             "Categoria": "Básicos"
+        },
+        {
+            "Codigo": 552,
+            "Nombre": "Pasta de tomate Celorrio 800g",
+            "Precio": 3.5,
+            "Cantidad": 32.0,
+            "Categoria": "Para la cocina"
+        },
+        {
+            "Codigo": 553,
+            "Nombre": "Chocolate con leche",
+            "Precio": 5.0,
+            "Cantidad": 30.0,
+            "Categoria": "Lácteos"
+        },
+        {
+            "Codigo": 554,
+            "Nombre": "Pepino en rodaja 2.9kg",
+            "Precio": 5.0,
+            "Cantidad": 18.0,
+            "Categoria": "Básicos"
+        },
+        {
+            "Codigo": 555,
+            "Nombre": "Pringles Fresko BBQ",
+            "Precio": 2.0,
+            "Cantidad": 24.0,
+            "Categoria": "Confituras"
+        },
+        {
+            "Codigo": 556,
+            "Nombre": "Pringles Fresko Cheddar Cheese",
+            "Precio": 2.0,
+            "Cantidad": 24.0,
+            "Categoria": "Confituras"
+        },
+        {
+            "Codigo": 557,
+            "Nombre": "Pringles Fresko Cream & Onion",
+            "Precio": 2.0,
+            "Cantidad": 24.0,
+            "Categoria": "Confituras"
+        },
+        {
+            "Codigo": 558,
+            "Nombre": "Pringles Fresko natural",
+            "Precio": 2.0,
+            "Cantidad": 24.0,
+            "Categoria": "Confituras"
+        },
+        {
+            "Codigo": 559,
+            "Nombre": "Néctar manzana Fresko 330ml X6",
+            "Precio": 5.5,
+            "Cantidad": 8.0,
+            "Categoria": "Bebidas"
+        },
+        {
+            "Codigo": 560,
+            "Nombre": "Néctar pera Fresko 330ml X6",
+            "Precio": 5.5,
+            "Cantidad": 8.0,
+            "Categoria": "Bebidas"
         }
     ],
     "remitentes": [
