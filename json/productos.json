@@ -36,13 +36,6 @@
             "Categoria": "Cárnicos y embutidos"
         },
         {
-            "Codigo": 11,
-            "Nombre": "File de huevos 30u",
-            "Precio": 4.8,
-            "Cantidad": 11.0,
-            "Categoria": "Cárnicos y embutidos"
-        },
-        {
             "Codigo": 16,
             "Nombre": "Picadillo de pollo condimentado 500g",
             "Precio": 1.4,
