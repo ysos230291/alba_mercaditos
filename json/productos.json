@@ -25,42 +25,42 @@
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
-            "Cantidad": 14.0,
+            "Cantidad": 13.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 6,
             "Nombre": "Caja de pollo 40lb muslo y contramuslo a granel",
             "Precio": 42.0,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 11,
             "Nombre": "File de huevos 30u",
             "Precio": 4.8,
-            "Cantidad": 12.0,
+            "Cantidad": 11.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 16,
             "Nombre": "Picadillo de pollo condimentado 500g",
             "Precio": 1.4,
-            "Cantidad": 18.0,
+            "Cantidad": 17.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 20,
             "Nombre": "Salchichas 340g",
             "Precio": 1.8,
-            "Cantidad": 50.0,
+            "Cantidad": 45.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 23,
             "Nombre": "Atún en aceite 1kg ",
             "Precio": 9.5,
-            "Cantidad": 20.0,
+            "Cantidad": 19.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -116,14 +116,14 @@
             "Codigo": 62,
             "Nombre": "Galletas Crakeñas  mantequilla 324g",
             "Precio": 2.6,
-            "Cantidad": 9.0,
+            "Cantidad": 7.0,
             "Categoria": "Confituras"
         },
         {
             "Codigo": 63,
             "Nombre": "Galletas Crakeñas soda 324g",
             "Precio": 2.6,
-            "Cantidad": 17.0,
+            "Cantidad": 15.0,
             "Categoria": "Confituras"
         },
         {
@@ -144,7 +144,7 @@
             "Codigo": 70,
             "Nombre": "Café La LLave 284g",
             "Precio": 7.5,
-            "Cantidad": 16.0,
+            "Cantidad": 15.0,
             "Categoria": "Café"
         },
         {
@@ -158,14 +158,14 @@
             "Codigo": 75,
             "Nombre": "Pqt de sal 1kg",
             "Precio": 0.8,
-            "Cantidad": 11.0,
+            "Cantidad": 10.0,
             "Categoria": "Para la cocina"
         },
         {
             "Codigo": 76,
             "Nombre": "Azúcar blanca 1kg",
             "Precio": 1.9,
-            "Cantidad": 18.0,
+            "Cantidad": 17.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -214,7 +214,7 @@
             "Codigo": 88,
             "Nombre": "Arroz bolsa 1kg",
             "Precio": 1.4,
-            "Cantidad": 22.0,
+            "Cantidad": 17.0,
             "Categoria": "Básicos"
         },
         {
@@ -438,7 +438,7 @@
             "Codigo": 61,
             "Nombre": "Galleta Soda 7 tacos",
             "Precio": 3.0,
-            "Cantidad": 19.0,
+            "Cantidad": 18.0,
             "Categoria": "Confituras"
         },
         {
@@ -459,7 +459,7 @@
             "Codigo": 177,
             "Nombre": "Tubo de chorizo aprox 2lb",
             "Precio": 2.5,
-            "Cantidad": 7.0,
+            "Cantidad": 6.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -480,7 +480,7 @@
             "Codigo": 183,
             "Nombre": "Manzanas rojas bolsa 3lb",
             "Precio": 8.0,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Frutas frescas"
         },
         {
@@ -494,7 +494,7 @@
             "Codigo": 190,
             "Nombre": "Lata melocotón almíbar 425g",
             "Precio": 2.8,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Confituras"
         },
         {
@@ -599,7 +599,7 @@
             "Codigo": 73,
             "Nombre": "Aceite 900ml",
             "Precio": 4.0,
-            "Cantidad": 65.0,
+            "Cantidad": 64.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -893,7 +893,7 @@
             "Codigo": 92,
             "Nombre": "Spaguettis 500g",
             "Precio": 1.2,
-            "Cantidad": 84.0,
+            "Cantidad": 82.0,
             "Categoria": "Básicos"
         },
         {
@@ -921,7 +921,7 @@
             "Codigo": 440,
             "Nombre": "Ketshup 310g",
             "Precio": 2.0,
-            "Cantidad": 35.0,
+            "Cantidad": 34.0,
             "Categoria": "Básicos"
         },
         {
@@ -1026,14 +1026,14 @@
             "Codigo": 461,
             "Nombre": "Pack 6 refresco limón lata",
             "Precio": 4.5,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 462,
             "Nombre": "Pack 6 lata refresco naranja",
             "Precio": 4.5,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -1278,7 +1278,7 @@
             "Codigo": 547,
             "Nombre": "Bolsa uvas rojas 2.2lb",
             "Precio": 12.0,
-            "Cantidad": 1.0,
+            "Cantidad": 3.0,
             "Categoria": "Frutas frescas"
         },
         {
@@ -1299,7 +1299,7 @@
             "Codigo": 552,
             "Nombre": "Pasta de tomate Celorrio 800g",
             "Precio": 3.5,
-            "Cantidad": 32.0,
+            "Cantidad": 30.0,
             "Categoria": "Para la cocina"
         },
         {
