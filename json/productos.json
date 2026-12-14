@@ -4,7 +4,7 @@
             "Codigo": 1,
             "Nombre": "Chuletas de cerdo con grasa y hueso 5lb",
             "Precio": 12.0,
-            "Cantidad": 3.0,
+            "Cantidad": 1.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -18,7 +18,7 @@
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
-            "Cantidad": 11.0,
+            "Cantidad": 10.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -32,7 +32,7 @@
             "Codigo": 20,
             "Nombre": "Salchichas 340g",
             "Precio": 1.8,
-            "Cantidad": 36.0,
+            "Cantidad": 34.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -95,7 +95,7 @@
             "Codigo": 62,
             "Nombre": "Galletas Crakeñas  mantequilla 324g",
             "Precio": 2.6,
-            "Cantidad": 7.0,
+            "Cantidad": 4.0,
             "Categoria": "Confituras"
         },
         {
@@ -109,7 +109,7 @@
             "Codigo": 65,
             "Nombre": "Pasta de bocaditos 500g",
             "Precio": 4.6,
-            "Cantidad": 19.0,
+            "Cantidad": 18.0,
             "Categoria": "Confituras"
         },
         {
@@ -151,28 +151,21 @@
             "Codigo": 77,
             "Nombre": "Vinagre 1L",
             "Precio": 0.8,
-            "Cantidad": 8.0,
+            "Cantidad": 7.0,
             "Categoria": "Para la cocina"
         },
         {
             "Codigo": 78,
             "Nombre": "Vino seco 1L",
             "Precio": 0.8,
-            "Cantidad": 21.0,
-            "Categoria": "Para la cocina"
-        },
-        {
-            "Codigo": 79,
-            "Nombre": "Zumo de limón 1L",
-            "Precio": 0.8,
-            "Cantidad": 5.0,
+            "Cantidad": 20.0,
             "Categoria": "Para la cocina"
         },
         {
             "Codigo": 80,
             "Nombre": "Zumo de naranja 1L",
             "Precio": 0.8,
-            "Cantidad": 27.0,
+            "Cantidad": 26.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -193,14 +186,14 @@
             "Codigo": 88,
             "Nombre": "Arroz bolsa 1kg",
             "Precio": 1.4,
-            "Cantidad": 12.0,
+            "Cantidad": 10.0,
             "Categoria": "Básicos"
         },
         {
             "Codigo": 94,
             "Nombre": "Sopa pollo instantánea",
             "Precio": 0.6,
-            "Cantidad": 53.0,
+            "Cantidad": 51.0,
             "Categoria": "Básicos"
         },
         {
@@ -326,7 +319,7 @@
             "Codigo": 147,
             "Nombre": "Leche 1kg Lela",
             "Precio": 6.0,
-            "Cantidad": 22.0,
+            "Cantidad": 15.0,
             "Categoria": "Lácteos"
         },
         {
@@ -400,6 +393,13 @@
             "Categoria": "Aseo"
         },
         {
+            "Codigo": 170,
+            "Nombre": "Toallitas húmedas 80u",
+            "Precio": 1.8,
+            "Cantidad": 6.0,
+            "Categoria": "Aseo"
+        },
+        {
             "Codigo": 61,
             "Nombre": "Galleta Soda 7 tacos",
             "Precio": 3.0,
@@ -410,7 +410,7 @@
             "Codigo": 175,
             "Nombre": " Chupa chupas XxL",
             "Precio": 4.8,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Confituras"
         },
         {
@@ -418,6 +418,13 @@
             "Nombre": "Jamonilla de pollo lata 340g",
             "Precio": 2.2,
             "Cantidad": 8.0,
+            "Categoria": "Cárnicos y embutidos"
+        },
+        {
+            "Codigo": 177,
+            "Nombre": "Tubo de chorizo aprox 2lb",
+            "Precio": 2.5,
+            "Cantidad": 2.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -438,7 +445,7 @@
             "Codigo": 183,
             "Nombre": "Manzanas rojas bolsa 3lb",
             "Precio": 8.0,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Frutas frescas"
         },
         {
@@ -494,7 +501,7 @@
             "Codigo": 267,
             "Nombre": "Membrillo La Conchita 500g",
             "Precio": 2.2,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Confituras"
         },
         {
@@ -522,7 +529,7 @@
             "Codigo": 314,
             "Nombre": "Lata Butter Cookies",
             "Precio": 4.0,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Confituras"
         },
         {
@@ -531,6 +538,13 @@
             "Precio": 6.0,
             "Cantidad": 18.0,
             "Categoria": "Confituras"
+        },
+        {
+            "Codigo": 148,
+            "Nombre": "1/2 Queso Gouda",
+            "Precio": 17.0,
+            "Cantidad": 3.0,
+            "Categoria": "Lácteos"
         },
         {
             "Codigo": 319,
@@ -547,10 +561,17 @@
             "Categoria": "Cárnicos y embutidos"
         },
         {
+            "Codigo": 327,
+            "Nombre": "Detergente 1kg",
+            "Precio": 2.5,
+            "Cantidad": 23.0,
+            "Categoria": "Aseo"
+        },
+        {
             "Codigo": 73,
             "Nombre": "Aceite 900ml",
             "Precio": 4.0,
-            "Cantidad": 58.0,
+            "Cantidad": 56.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -578,14 +599,14 @@
             "Codigo": 356,
             "Nombre": "Barra de chocolate con avellanas",
             "Precio": 0.5,
-            "Cantidad": 15.0,
+            "Cantidad": 10.0,
             "Categoria": "Confituras"
         },
         {
             "Codigo": 357,
             "Nombre": "Barra de chocolate con pistachos",
             "Precio": 0.5,
-            "Cantidad": 13.0,
+            "Cantidad": 12.0,
             "Categoria": "Confituras"
         },
         {
@@ -606,14 +627,14 @@
             "Codigo": 96,
             "Nombre": "Miel de abejas 340g",
             "Precio": 2.5,
-            "Cantidad": 35.0,
+            "Cantidad": 34.0,
             "Categoria": "Básicos"
         },
         {
             "Codigo": 30,
             "Nombre": "Galletas Roundy  chocolate",
             "Precio": 0.9,
-            "Cantidad": 25.0,
+            "Cantidad": 23.0,
             "Categoria": "Confituras"
         },
         {
@@ -627,14 +648,14 @@
             "Codigo": 34,
             "Nombre": "Galletas Nikito fresa",
             "Precio": 0.7,
-            "Cantidad": 22.0,
+            "Cantidad": 21.0,
             "Categoria": "Confituras"
         },
         {
             "Codigo": 35,
             "Nombre": "Galletas Nikito dulce de leche",
             "Precio": 0.7,
-            "Cantidad": 26.0,
+            "Cantidad": 23.0,
             "Categoria": "Confituras"
         },
         {
@@ -655,7 +676,7 @@
             "Codigo": 368,
             "Nombre": "Sorbeticos mini de fresa 200g",
             "Precio": 1.8,
-            "Cantidad": 72.0,
+            "Cantidad": 71.0,
             "Categoria": "Confituras"
         },
         {
@@ -725,7 +746,7 @@
             "Codigo": 378,
             "Nombre": "Natilla fresa 40g",
             "Precio": 0.7,
-            "Cantidad": 36.0,
+            "Cantidad": 35.0,
             "Categoria": "Confituras"
         },
         {
@@ -753,8 +774,15 @@
             "Codigo": 401,
             "Nombre": "Sorbeto Nezca chocolate 80g",
             "Precio": 0.8,
-            "Cantidad": 11.0,
+            "Cantidad": 9.0,
             "Categoria": "Confituras"
+        },
+        {
+            "Codigo": 404,
+            "Nombre": "Pepinillos en vinagre Vima 2kg",
+            "Precio": 10.0,
+            "Cantidad": 2.0,
+            "Categoria": "Básicos"
         },
         {
             "Codigo": 405,
@@ -762,6 +790,13 @@
             "Precio": 5.8,
             "Cantidad": 11.0,
             "Categoria": "Café"
+        },
+        {
+            "Codigo": 410,
+            "Nombre": "Aceite canola y maíz Crisol 2.84Lt",
+            "Precio": 13.8,
+            "Cantidad": 3.0,
+            "Categoria": "Para la cocina"
         },
         {
             "Codigo": 411,
@@ -820,10 +855,17 @@
             "Categoria": "Para la cocina"
         },
         {
+            "Codigo": 283,
+            "Nombre": "Mermelada de guayaba 3.2Kg",
+            "Precio": 6.0,
+            "Cantidad": 2.0,
+            "Categoria": "Confituras"
+        },
+        {
             "Codigo": 15,
             "Nombre": "Picadillo cocinerito 400g",
             "Precio": 1.2,
-            "Cantidad": 24.0,
+            "Cantidad": 20.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -837,7 +879,7 @@
             "Codigo": 93,
             "Nombre": "Fideos 500g",
             "Precio": 1.1,
-            "Cantidad": 60.0,
+            "Cantidad": 56.0,
             "Categoria": "Básicos"
         },
         {
@@ -851,7 +893,7 @@
             "Codigo": 439,
             "Nombre": "Carne rusa lata 450g",
             "Precio": 2.0,
-            "Cantidad": 39.0,
+            "Cantidad": 38.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -865,7 +907,7 @@
             "Codigo": 442,
             "Nombre": "Futos secos coctel  175g",
             "Precio": 3.0,
-            "Cantidad": 29.0,
+            "Cantidad": 28.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -1019,7 +1061,7 @@
             "Codigo": 477,
             "Nombre": "Sardinas en tomate 155g",
             "Precio": 1.1,
-            "Cantidad": 217.0,
+            "Cantidad": 215.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1152,7 +1194,7 @@
             "Codigo": 525,
             "Nombre": "Medio queso Gouda",
             "Precio": 18.0,
-            "Cantidad": 9.0,
+            "Cantidad": 6.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -1205,10 +1247,17 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
+            "Codigo": 545,
+            "Nombre": "Refresco Havik 24 u surtido",
+            "Precio": 16.0,
+            "Cantidad": 2.0,
+            "Categoria": "Bebidas"
+        },
+        {
             "Codigo": 546,
             "Nombre": "Pack 6 cervezas Presidente",
             "Precio": 5.5,
-            "Cantidad": 15.0,
+            "Cantidad": 14.0,
             "Categoria": "Bebidas"
         },
         {
@@ -1320,7 +1369,7 @@
             "Codigo": 564,
             "Nombre": "Sorbeto avellana y chocolate 80g",
             "Precio": 0.7,
-            "Cantidad": 50.0,
+            "Cantidad": 49.0,
             "Categoria": "Confituras"
         },
         {
