@@ -25,14 +25,14 @@
             "Codigo": 16,
             "Nombre": "Picadillo de pollo condimentado 500g",
             "Precio": 1.4,
-            "Cantidad": 12.0,
+            "Cantidad": 11.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 20,
             "Nombre": "Salchichas 340g",
             "Precio": 1.8,
-            "Cantidad": 34.0,
+            "Cantidad": 32.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -60,7 +60,7 @@
             "Codigo": 45,
             "Nombre": "Caramelos blandos 100u",
             "Precio": 2.5,
-            "Cantidad": 12.0,
+            "Cantidad": 10.0,
             "Categoria": "Confituras"
         },
         {
@@ -81,7 +81,7 @@
             "Codigo": 56,
             "Nombre": "Cascos de naranja 482g",
             "Precio": 6.0,
-            "Cantidad": 5.0,
+            "Cantidad": 3.0,
             "Categoria": "Confituras"
         },
         {
@@ -116,14 +116,14 @@
             "Codigo": 68,
             "Nombre": "Café Nezca 250g",
             "Precio": 4.5,
-            "Cantidad": 23.0,
+            "Cantidad": 20.0,
             "Categoria": "Café"
         },
         {
             "Codigo": 70,
             "Nombre": "Café La LLave 284g",
             "Precio": 7.5,
-            "Cantidad": 15.0,
+            "Cantidad": 12.0,
             "Categoria": "Café"
         },
         {
@@ -134,17 +134,10 @@
             "Categoria": "Café"
         },
         {
-            "Codigo": 75,
-            "Nombre": "Pqt de sal 1kg",
-            "Precio": 0.8,
-            "Cantidad": 6.0,
-            "Categoria": "Para la cocina"
-        },
-        {
             "Codigo": 76,
             "Nombre": "Azúcar blanca 1kg",
             "Precio": 1.9,
-            "Cantidad": 11.0,
+            "Cantidad": 10.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -179,28 +172,28 @@
             "Codigo": 87,
             "Nombre": "Frijol negro 1kg",
             "Precio": 2.0,
-            "Cantidad": 15.0,
+            "Cantidad": 14.0,
             "Categoria": "Básicos"
         },
         {
             "Codigo": 88,
             "Nombre": "Arroz bolsa 1kg",
             "Precio": 1.4,
-            "Cantidad": 10.0,
+            "Cantidad": 3.0,
             "Categoria": "Básicos"
         },
         {
             "Codigo": 94,
             "Nombre": "Sopa pollo instantánea",
             "Precio": 0.6,
-            "Cantidad": 51.0,
+            "Cantidad": 46.0,
             "Categoria": "Básicos"
         },
         {
             "Codigo": 95,
             "Nombre": "Sopa res instantánea",
             "Precio": 0.6,
-            "Cantidad": 60.0,
+            "Cantidad": 55.0,
             "Categoria": "Básicos"
         },
         {
@@ -319,7 +312,7 @@
             "Codigo": 147,
             "Nombre": "Leche 1kg Lela",
             "Precio": 6.0,
-            "Cantidad": 15.0,
+            "Cantidad": 14.0,
             "Categoria": "Lácteos"
         },
         {
@@ -333,7 +326,7 @@
             "Codigo": 154,
             "Nombre": "Yogurt Yokey guanábana",
             "Precio": 5.2,
-            "Cantidad": 8.0,
+            "Cantidad": 7.0,
             "Categoria": "Lácteos"
         },
         {
@@ -347,7 +340,7 @@
             "Codigo": 157,
             "Nombre": "Set 4 vasitos yogurt fresa",
             "Precio": 2.5,
-            "Cantidad": 13.0,
+            "Cantidad": 12.0,
             "Categoria": "Lácteos"
         },
         {
@@ -361,7 +354,7 @@
             "Codigo": 160,
             "Nombre": "Set 4 vasitos yogurt macedonia",
             "Precio": 2.5,
-            "Cantidad": 20.0,
+            "Cantidad": 19.0,
             "Categoria": "Lácteos"
         },
         {
@@ -414,17 +407,10 @@
             "Categoria": "Confituras"
         },
         {
-            "Codigo": 176,
-            "Nombre": "Jamonilla de pollo lata 340g",
-            "Precio": 2.2,
-            "Cantidad": 8.0,
-            "Categoria": "Cárnicos y embutidos"
-        },
-        {
             "Codigo": 177,
             "Nombre": "Tubo de chorizo aprox 2lb",
             "Precio": 2.5,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -440,13 +426,6 @@
             "Precio": 2.2,
             "Cantidad": 68.0,
             "Categoria": "Básicos"
-        },
-        {
-            "Codigo": 183,
-            "Nombre": "Manzanas rojas bolsa 3lb",
-            "Precio": 8.0,
-            "Cantidad": 1.0,
-            "Categoria": "Frutas frescas"
         },
         {
             "Codigo": 189,
@@ -466,7 +445,7 @@
             "Codigo": 193,
             "Nombre": "Jamonilla de res 340g",
             "Precio": 2.2,
-            "Cantidad": 6.0,
+            "Cantidad": 4.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -519,13 +498,6 @@
             "Categoria": "Café"
         },
         {
-            "Codigo": 313,
-            "Nombre": "Croquetas pollo Vima 500g",
-            "Precio": 4.2,
-            "Cantidad": 3.0,
-            "Categoria": "Cárnicos y embutidos"
-        },
-        {
             "Codigo": 314,
             "Nombre": "Lata Butter Cookies",
             "Precio": 4.0,
@@ -564,14 +536,14 @@
             "Codigo": 327,
             "Nombre": "Detergente 1kg",
             "Precio": 2.5,
-            "Cantidad": 23.0,
+            "Cantidad": 22.0,
             "Categoria": "Aseo"
         },
         {
             "Codigo": 73,
             "Nombre": "Aceite 900ml",
             "Precio": 4.0,
-            "Cantidad": 56.0,
+            "Cantidad": 55.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -837,7 +809,7 @@
             "Codigo": 421,
             "Nombre": "Frijol negro 1kg",
             "Precio": 2.5,
-            "Cantidad": 26.0,
+            "Cantidad": 23.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -851,7 +823,7 @@
             "Codigo": 425,
             "Nombre": "Aceite de girasol 1L",
             "Precio": 4.5,
-            "Cantidad": 97.0,
+            "Cantidad": 96.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -862,17 +834,10 @@
             "Categoria": "Confituras"
         },
         {
-            "Codigo": 15,
-            "Nombre": "Picadillo cocinerito 400g",
-            "Precio": 1.2,
-            "Cantidad": 20.0,
-            "Categoria": "Cárnicos y embutidos"
-        },
-        {
             "Codigo": 92,
             "Nombre": "Spaguettis 500g",
             "Precio": 1.2,
-            "Cantidad": 72.0,
+            "Cantidad": 71.0,
             "Categoria": "Básicos"
         },
         {
@@ -893,7 +858,7 @@
             "Codigo": 439,
             "Nombre": "Carne rusa lata 450g",
             "Precio": 2.0,
-            "Cantidad": 38.0,
+            "Cantidad": 36.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1061,7 +1026,7 @@
             "Codigo": 477,
             "Nombre": "Sardinas en tomate 155g",
             "Precio": 1.1,
-            "Cantidad": 215.0,
+            "Cantidad": 212.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1299,7 +1264,7 @@
             "Codigo": 554,
             "Nombre": "Pepino en rodaja 2.9kg",
             "Precio": 5.0,
-            "Cantidad": 18.0,
+            "Cantidad": 17.0,
             "Categoria": "Básicos"
         },
         {
@@ -1313,14 +1278,14 @@
             "Codigo": 556,
             "Nombre": "Pringles Fresko Cheddar Cheese",
             "Precio": 2.0,
-            "Cantidad": 22.0,
+            "Cantidad": 21.0,
             "Categoria": "Confituras"
         },
         {
             "Codigo": 557,
             "Nombre": "Pringles Fresko Cream & Onion",
             "Precio": 2.0,
-            "Cantidad": 22.0,
+            "Cantidad": 21.0,
             "Categoria": "Confituras"
         },
         {
@@ -1348,7 +1313,7 @@
             "Codigo": 561,
             "Nombre": "Sorbeto Limón 80g",
             "Precio": 0.7,
-            "Cantidad": 50.0,
+            "Cantidad": 48.0,
             "Categoria": "Confituras"
         },
         {
