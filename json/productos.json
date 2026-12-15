@@ -15,13 +15,6 @@
             "Categoria": "Cárnicos y embutidos"
         },
         {
-            "Codigo": 6,
-            "Nombre": "Caja de pollo 40lb muslo y contramuslo a granel",
-            "Precio": 40.0,
-            "Cantidad": 1.0,
-            "Categoria": "Cárnicos y embutidos"
-        },
-        {
             "Codigo": 16,
             "Nombre": "Picadillo de pollo condimentado 500g",
             "Precio": 1.3,
@@ -249,28 +242,28 @@
             "Codigo": 118,
             "Nombre": "Refresco lata limón X6",
             "Precio": 4.25,
-            "Cantidad": 14.0,
+            "Cantidad": 13.0,
             "Categoria": "Bebidas"
         },
         {
             "Codigo": 119,
             "Nombre": "Refresco lata naranja X6",
             "Precio": 4.25,
-            "Cantidad": 9.0,
+            "Cantidad": 8.0,
             "Categoria": "Bebidas"
         },
         {
             "Codigo": 120,
             "Nombre": "Refresco lata mate X6",
             "Precio": 4.25,
-            "Cantidad": 12.0,
+            "Cantidad": 11.0,
             "Categoria": "Bebidas"
         },
         {
             "Codigo": 121,
             "Nombre": "Refresco lata piñita X6",
             "Precio": 4.25,
-            "Cantidad": 21.0,
+            "Cantidad": 20.0,
             "Categoria": "Bebidas"
         },
         {
@@ -361,7 +354,7 @@
             "Codigo": 163,
             "Nombre": "Jabón de baño",
             "Precio": 0.55,
-            "Cantidad": 212.0,
+            "Cantidad": 192.0,
             "Categoria": "Aseo"
         },
         {
@@ -411,13 +404,6 @@
             "Nombre": "Jamonilla de pollo lata 340g",
             "Precio": 2.2,
             "Cantidad": 6.0,
-            "Categoria": "Cárnicos y embutidos"
-        },
-        {
-            "Codigo": 177,
-            "Nombre": "Tubo de chorizo aprox 2lb",
-            "Precio": 2.5,
-            "Cantidad": 1.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -494,7 +480,7 @@
             "Codigo": 117,
             "Nombre": "Refresco cola lata x6",
             "Precio": 4.25,
-            "Cantidad": 10.0,
+            "Cantidad": 9.0,
             "Categoria": "Bebidas"
         },
         {
@@ -550,7 +536,7 @@
             "Codigo": 73,
             "Nombre": "Aceite 900ml",
             "Precio": 4.0,
-            "Cantidad": 50.0,
+            "Cantidad": 45.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -579,13 +565,6 @@
             "Nombre": "Barra chocolate con café",
             "Precio": 0.5,
             "Cantidad": 20.0,
-            "Categoria": "Confituras"
-        },
-        {
-            "Codigo": 356,
-            "Nombre": "Barra de chocolate con avellanas",
-            "Precio": 0.5,
-            "Cantidad": 6.0,
             "Categoria": "Confituras"
         },
         {
@@ -1118,14 +1097,14 @@
             "Nombre": "Jamón Seco ahumado 2.5lb",
             "Precio": 7.5,
             "Cantidad": 44.0,
-            "Categoria": "Ofertas Fin de año"
+            "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 513,
             "Nombre": "Chorizo vela ahumado 2lb",
             "Precio": 6.5,
             "Cantidad": 44.0,
-            "Categoria": "Ofertas Fin de año"
+            "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 460,
