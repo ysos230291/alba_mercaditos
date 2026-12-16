@@ -1,10 +1,17 @@
 {
     "productos": [
         {
+            "Codigo": 4,
+            "Nombre": "Lomo deshuesado 3lb",
+            "Precio": 10.0,
+            "Cantidad": 5.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
-            "Cantidad": 6.0,
+            "Cantidad": 2.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -724,9 +731,9 @@
         {
             "Codigo": 417,
             "Nombre": "Galletas Deli Craker 5 tacos Queso",
-            "Precio": 3.5,
+            "Precio": 3.8,
             "Cantidad": 58.0,
-            "Categoria": "Confituras"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 419,
@@ -747,6 +754,13 @@
             "Nombre": "Frijol negro 1kg",
             "Precio": 2.5,
             "Cantidad": 23.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 423,
+            "Nombre": "Mermelada de mango 3kg",
+            "Precio": 7.0,
+            "Cantidad": 2.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -822,7 +836,7 @@
         {
             "Codigo": 446,
             "Nombre": "Crakeñas 4 tacos mantequilla",
-            "Precio": 3.0,
+            "Precio": 3.2,
             "Cantidad": 20.0,
             "Categoria": "Ofertas Fin de año"
         },
@@ -892,14 +906,14 @@
         {
             "Codigo": 457,
             "Nombre": "Caja 24 cerveza importada Hollandia/Shekels",
-            "Precio": 22.0,
+            "Precio": 24.0,
             "Cantidad": 16.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 458,
             "Nombre": "Cerveza Cristal 24u",
-            "Precio": 25.0,
+            "Precio": 26.0,
             "Cantidad": 6.0,
             "Categoria": "Ofertas Fin de año"
         },
@@ -957,6 +971,13 @@
             "Nombre": "Mayonesa Celorrio",
             "Precio": 4.5,
             "Cantidad": 18.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 476,
+            "Nombre": "Paquetes de bombones 500g",
+            "Precio": 5.8,
+            "Cantidad": 1.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -1030,23 +1051,37 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
+            "Codigo": 507,
+            "Nombre": "Lomo ahumado deshuesado 3lb",
+            "Precio": 14.0,
+            "Cantidad": 5.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 510,
+            "Nombre": "Salchichas 340g",
+            "Precio": 2.0,
+            "Cantidad": 15.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado aprox 1.9 a 2lb",
-            "Precio": 6.5,
+            "Precio": 7.0,
             "Cantidad": 42.0,
-            "Categoria": "Cárnicos y embutidos"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 513,
             "Nombre": "Chorizo vela ahumado 2lb",
-            "Precio": 6.0,
+            "Precio": 6.5,
             "Cantidad": 43.0,
-            "Categoria": "Cárnicos y embutidos"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 460,
             "Nombre": "Cerveza importada x unidad",
-            "Precio": 1.0,
+            "Precio": 1.1,
             "Cantidad": 61.0,
             "Categoria": "Ofertas Fin de año"
         },
@@ -1062,6 +1097,13 @@
             "Nombre": "Chuletas de cerdo 5lb",
             "Precio": 14.0,
             "Cantidad": 3.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 516,
+            "Nombre": "File de huevos 30u",
+            "Precio": 5.2,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -1081,7 +1123,7 @@
         {
             "Codigo": 81,
             "Nombre": "Aceitunas sin hueso 230g",
-            "Precio": 4.0,
+            "Precio": 4.2,
             "Cantidad": 40.0,
             "Categoria": "Ofertas Fin de año"
         },
@@ -1158,9 +1200,9 @@
         {
             "Codigo": 546,
             "Nombre": "Pack 6 cervezas Presidente",
-            "Precio": 5.5,
+            "Precio": 6.0,
             "Cantidad": 12.0,
-            "Categoria": "Bebidas"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 547,
@@ -1174,7 +1216,7 @@
             "Nombre": "Ajo en polvo Badia 9oz",
             "Precio": 4.5,
             "Cantidad": 7.0,
-            "Categoria": "Para la cocina"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 552,
@@ -1188,42 +1230,42 @@
             "Nombre": "Chocolate con leche",
             "Precio": 5.0,
             "Cantidad": 26.0,
-            "Categoria": "Lácteos"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 554,
             "Nombre": "Pepino en rodaja 2.9kg",
-            "Precio": 5.0,
+            "Precio": 5.5,
             "Cantidad": 17.0,
-            "Categoria": "Básicos"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 555,
             "Nombre": "Pringles Fresko BBQ",
-            "Precio": 2.0,
+            "Precio": 2.5,
             "Cantidad": 22.0,
-            "Categoria": "Confituras"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 556,
             "Nombre": "Pringles Fresko Cheddar Cheese",
-            "Precio": 2.0,
+            "Precio": 2.5,
             "Cantidad": 20.0,
-            "Categoria": "Confituras"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 557,
             "Nombre": "Pringles Fresko Cream & Onion",
-            "Precio": 2.0,
+            "Precio": 2.5,
             "Cantidad": 18.0,
-            "Categoria": "Confituras"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 558,
             "Nombre": "Pringles Fresko natural",
-            "Precio": 2.0,
+            "Precio": 2.5,
             "Cantidad": 19.0,
-            "Categoria": "Confituras"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 559,
@@ -1242,37 +1284,37 @@
         {
             "Codigo": 561,
             "Nombre": "Sorbeto Limón 80g",
-            "Precio": 0.7,
+            "Precio": 0.8,
             "Cantidad": 45.0,
-            "Categoria": "Confituras"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 562,
             "Nombre": "Sorbeto Chocolate blanco 80g",
-            "Precio": 0.7,
+            "Precio": 0.8,
             "Cantidad": 47.0,
-            "Categoria": "Confituras"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 563,
             "Nombre": "Sorbeto chocolate 80g",
-            "Precio": 0.7,
+            "Precio": 0.8,
             "Cantidad": 47.0,
-            "Categoria": "Confituras"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 564,
             "Nombre": "Sorbeto avellana y chocolate 80g",
-            "Precio": 0.7,
+            "Precio": 0.8,
             "Cantidad": 38.0,
-            "Categoria": "Confituras"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 565,
             "Nombre": "Sorbeto Napolitano 80g",
-            "Precio": 0.7,
+            "Precio": 0.8,
             "Cantidad": 47.0,
-            "Categoria": "Confituras"
+            "Categoria": "Ofertas Fin de año"
         }
     ],
     "remitentes": [
