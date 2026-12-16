@@ -4,21 +4,14 @@
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
-            "Cantidad": 7.0,
+            "Cantidad": 6.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 11,
             "Nombre": "File de huevos 30u",
             "Precio": 4.8,
-            "Cantidad": 10.0,
-            "Categoria": "Cárnicos y embutidos"
-        },
-        {
-            "Codigo": 16,
-            "Nombre": "Picadillo de pollo condimentado 500g",
-            "Precio": 1.3,
-            "Cantidad": 7.0,
+            "Cantidad": 5.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -64,13 +57,6 @@
             "Categoria": "Confituras"
         },
         {
-            "Codigo": 56,
-            "Nombre": "Cascos de naranja 482g",
-            "Precio": 6.0,
-            "Cantidad": 3.0,
-            "Categoria": "Confituras"
-        },
-        {
             "Codigo": 58,
             "Nombre": "Fruta bomba almíbar 963g",
             "Precio": 10.0,
@@ -81,7 +67,7 @@
             "Codigo": 62,
             "Nombre": "Galletas Crakeñas  mantequilla 324g",
             "Precio": 2.6,
-            "Cantidad": 9.0,
+            "Cantidad": 5.0,
             "Categoria": "Confituras"
         },
         {
@@ -102,7 +88,7 @@
             "Codigo": 68,
             "Nombre": "Café Nezca 250g",
             "Precio": 4.5,
-            "Cantidad": 16.0,
+            "Cantidad": 12.0,
             "Categoria": "Café"
         },
         {
@@ -214,7 +200,7 @@
             "Codigo": 115,
             "Nombre": "Cerveza Cristal caja 24u",
             "Precio": 24.0,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Bebidas"
         },
         {
@@ -263,7 +249,7 @@
             "Codigo": 142,
             "Nombre": "H.Club Reserva 700ml",
             "Precio": 13.0,
-            "Cantidad": 25.0,
+            "Cantidad": 24.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -277,14 +263,14 @@
             "Codigo": 145,
             "Nombre": "Leche condensada 390g",
             "Precio": 1.4,
-            "Cantidad": 13.0,
+            "Cantidad": 9.0,
             "Categoria": "Lácteos"
         },
         {
             "Codigo": 147,
             "Nombre": "Leche 1kg Lela",
             "Precio": 6.0,
-            "Cantidad": 11.0,
+            "Cantidad": 10.0,
             "Categoria": "Lácteos"
         },
         {
@@ -410,7 +396,7 @@
             "Codigo": 193,
             "Nombre": "Jamonilla de res 340g",
             "Precio": 2.5,
-            "Cantidad": 50.0,
+            "Cantidad": 49.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -501,7 +487,7 @@
             "Codigo": 73,
             "Nombre": "Aceite 900ml",
             "Precio": 4.0,
-            "Cantidad": 40.0,
+            "Cantidad": 39.0,
             "Categoria": "Para la cocina"
         },
         {
@@ -515,7 +501,7 @@
             "Codigo": 336,
             "Nombre": "Café Bustelo 283g",
             "Precio": 8.0,
-            "Cantidad": 11.0,
+            "Cantidad": 10.0,
             "Categoria": "Café"
         },
         {
@@ -592,7 +578,7 @@
             "Codigo": 150,
             "Nombre": "Havana Club Ritual 700ml",
             "Precio": 10.0,
-            "Cantidad": 21.0,
+            "Cantidad": 20.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -977,7 +963,7 @@
             "Codigo": 477,
             "Nombre": "Sardinas en tomate 155g",
             "Precio": 1.1,
-            "Cantidad": 209.0,
+            "Cantidad": 205.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1047,7 +1033,7 @@
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado aprox 1.9 a 2lb",
             "Precio": 6.5,
-            "Cantidad": 44.0,
+            "Cantidad": 42.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1201,7 +1187,7 @@
             "Codigo": 553,
             "Nombre": "Chocolate con leche",
             "Precio": 5.0,
-            "Cantidad": 27.0,
+            "Cantidad": 26.0,
             "Categoria": "Lácteos"
         },
         {
