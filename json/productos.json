@@ -11,21 +11,21 @@
             "Codigo": 5,
             "Nombre": "Paquete de pollo muslo y contramuslo 10lb",
             "Precio": 12.0,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 11,
             "Nombre": "File de huevos 30u",
             "Precio": 4.8,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 20,
             "Nombre": "Salchichas 340g",
             "Precio": 1.6,
-            "Cantidad": 19.0,
+            "Cantidad": 14.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -69,13 +69,6 @@
             "Precio": 10.0,
             "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 62,
-            "Nombre": "Galletas Crakeñas  mantequilla 324g",
-            "Precio": 2.6,
-            "Cantidad": 5.0,
-            "Categoria": "Confituras"
         },
         {
             "Codigo": 63,
@@ -221,7 +214,7 @@
             "Codigo": 119,
             "Nombre": "Refresco lata naranja X6",
             "Precio": 4.25,
-            "Cantidad": 8.0,
+            "Cantidad": 7.0,
             "Categoria": "Bebidas"
         },
         {
@@ -270,7 +263,7 @@
             "Codigo": 145,
             "Nombre": "Leche condensada 390g",
             "Precio": 1.4,
-            "Cantidad": 9.0,
+            "Cantidad": 7.0,
             "Categoria": "Lácteos"
         },
         {
@@ -281,24 +274,17 @@
             "Categoria": "Lácteos"
         },
         {
-            "Codigo": 152,
-            "Nombre": "Yogurt Yokey fresa",
-            "Precio": 5.2,
-            "Cantidad": 3.0,
-            "Categoria": "Lácteos"
-        },
-        {
             "Codigo": 154,
             "Nombre": "Yogurt Yokey guanábana",
             "Precio": 5.2,
-            "Cantidad": 6.0,
+            "Cantidad": 4.0,
             "Categoria": "Lácteos"
         },
         {
             "Codigo": 155,
             "Nombre": "Yogurt Yokey piña colada",
             "Precio": 5.2,
-            "Cantidad": 8.0,
+            "Cantidad": 6.0,
             "Categoria": "Lácteos"
         },
         {
@@ -466,7 +452,7 @@
             "Codigo": 148,
             "Nombre": "1/2 Queso Gouda",
             "Precio": 17.0,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Lácteos"
         },
         {
@@ -475,13 +461,6 @@
             "Precio": 20.0,
             "Cantidad": 9.0,
             "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 25,
-            "Nombre": "Paquete de 10 colas de langosta",
-            "Precio": 16.0,
-            "Cantidad": 1.0,
-            "Categoria": "Cárnicos y embutidos"
         },
         {
             "Codigo": 327,
@@ -788,7 +767,7 @@
             "Codigo": 92,
             "Nombre": "Spaguettis 500g",
             "Precio": 1.2,
-            "Cantidad": 61.0,
+            "Cantidad": 59.0,
             "Categoria": "Básicos"
         },
         {
@@ -984,7 +963,7 @@
             "Codigo": 477,
             "Nombre": "Sardinas en tomate 155g",
             "Precio": 1.1,
-            "Cantidad": 205.0,
+            "Cantidad": 203.0,
             "Categoria": "Cárnicos y embutidos"
         },
         {
@@ -1018,9 +997,9 @@
         {
             "Codigo": 498,
             "Nombre": "Fritas de plátano 567g",
-            "Precio": 11.0,
+            "Precio": 12.0,
             "Cantidad": 27.0,
-            "Categoria": "Confituras"
+            "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 499,
@@ -1068,14 +1047,14 @@
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado aprox 1.9 a 2lb",
             "Precio": 7.0,
-            "Cantidad": 42.0,
+            "Cantidad": 40.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 513,
             "Nombre": "Chorizo vela ahumado 2lb",
             "Precio": 6.5,
-            "Cantidad": 43.0,
+            "Cantidad": 41.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -1278,7 +1257,7 @@
             "Codigo": 560,
             "Nombre": "Néctar pera Fresko 330ml X6",
             "Precio": 5.5,
-            "Cantidad": 8.0,
+            "Cantidad": 7.0,
             "Categoria": "Bebidas"
         },
         {
