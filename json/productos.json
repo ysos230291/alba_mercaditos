@@ -4,7 +4,7 @@
             "Codigo": 27,
             "Nombre": "Turrón blando de almendras",
             "Precio": 4.0,
-            "Cantidad": 27.0,
+            "Cantidad": 20.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -169,13 +169,6 @@
             "Categoria": "Útiles para el hogar"
         },
         {
-            "Codigo": 416,
-            "Nombre": "Lata Butter Cookies",
-            "Precio": 5.0,
-            "Cantidad": 5.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
             "Codigo": 417,
             "Nombre": "Galletas Deli Craker 5 tacos Queso",
             "Precio": 3.8,
@@ -200,14 +193,14 @@
             "Codigo": 421,
             "Nombre": "Frijol negro 1kg",
             "Precio": 2.5,
-            "Cantidad": 22.0,
+            "Cantidad": 20.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 423,
             "Nombre": "Mermelada de mango 3kg",
             "Precio": 7.0,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -235,7 +228,7 @@
             "Codigo": 446,
             "Nombre": "Crakeñas 4 tacos mantequilla",
             "Precio": 3.2,
-            "Cantidad": 19.0,
+            "Cantidad": 17.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -249,21 +242,14 @@
             "Codigo": 448,
             "Nombre": "Café Nezca 250g",
             "Precio": 5.0,
-            "Cantidad": 15.0,
+            "Cantidad": 14.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 449,
             "Nombre": "Café Villa Rica 250g",
             "Precio": 4.8,
-            "Cantidad": 8.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 450,
-            "Nombre": "Café La llave 284g",
-            "Precio": 7.5,
-            "Cantidad": 8.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -277,7 +263,7 @@
             "Codigo": 452,
             "Nombre": "Frijol Colorado 1 Kg",
             "Precio": 2.5,
-            "Cantidad": 33.0,
+            "Cantidad": 32.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -312,14 +298,14 @@
             "Codigo": 461,
             "Nombre": "Pack 6 refresco limón lata",
             "Precio": 4.5,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 462,
             "Nombre": "Pack 6 lata refresco naranja",
             "Precio": 4.5,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -344,17 +330,17 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
-            "Codigo": 466,
-            "Nombre": "Leche Lela 1kg",
-            "Precio": 7.0,
-            "Cantidad": 8.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
             "Codigo": 467,
             "Nombre": "Pack 6 refresco cola lata",
             "Precio": 4.5,
-            "Cantidad": 31.0,
+            "Cantidad": 30.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 472,
+            "Nombre": "Pack 6 malta Morena",
+            "Precio": 5.0,
+            "Cantidad": 10.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -375,7 +361,7 @@
             "Codigo": 495,
             "Nombre": "Azúcar blanca 1kg",
             "Precio": 2.2,
-            "Cantidad": 21.0,
+            "Cantidad": 19.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -417,14 +403,14 @@
             "Codigo": 510,
             "Nombre": "Salchichas 340g",
             "Precio": 2.0,
-            "Cantidad": 14.0,
+            "Cantidad": 12.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado aprox 1.9 a 2lb",
             "Precio": 7.0,
-            "Cantidad": 38.0,
+            "Cantidad": 37.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -445,14 +431,14 @@
             "Codigo": 514,
             "Nombre": "Croqueta Vima pollo 500g",
             "Precio": 4.5,
-            "Cantidad": 16.0,
+            "Cantidad": 15.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 515,
             "Nombre": "Chuletas de cerdo 5lb",
             "Precio": 14.0,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -480,14 +466,14 @@
             "Codigo": 524,
             "Nombre": "Aceite 1L",
             "Precio": 4.8,
-            "Cantidad": 8.0,
+            "Cantidad": 6.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 525,
             "Nombre": "Medio queso Gouda",
             "Precio": 18.0,
-            "Cantidad": 4.0,
+            "Cantidad": 2.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -641,7 +627,7 @@
             "Codigo": 564,
             "Nombre": "Sorbeto avellana y chocolate 80g",
             "Precio": 0.8,
-            "Cantidad": 36.0,
+            "Cantidad": 32.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
