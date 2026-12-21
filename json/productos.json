@@ -95,7 +95,7 @@
             "Codigo": 336,
             "Nombre": "Café Bustelo 283g",
             "Precio": 8.0,
-            "Cantidad": 10.0,
+            "Cantidad": 7.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -144,7 +144,7 @@
             "Codigo": 373,
             "Nombre": "Ventilador recargable F6",
             "Precio": 52.0,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Útiles para el hogar"
         },
         {
@@ -235,7 +235,7 @@
             "Codigo": 447,
             "Nombre": "Pasta bocadito 500g",
             "Precio": 5.0,
-            "Cantidad": 15.0,
+            "Cantidad": 14.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -263,21 +263,14 @@
             "Codigo": 452,
             "Nombre": "Frijol Colorado 1 Kg",
             "Precio": 2.5,
-            "Cantidad": 32.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 453,
-            "Nombre": "Arroz  importado 1kg",
-            "Precio": 1.8,
-            "Cantidad": 17.0,
+            "Cantidad": 27.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 455,
             "Nombre": "Spaguettis 500g",
             "Precio": 1.2,
-            "Cantidad": 14.0,
+            "Cantidad": 11.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -347,28 +340,28 @@
             "Codigo": 473,
             "Nombre": "Mayonesa Celorrio",
             "Precio": 4.5,
-            "Cantidad": 18.0,
+            "Cantidad": 16.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 490,
             "Nombre": "Pasta de tomate 400g",
             "Precio": 1.3,
-            "Cantidad": 120.0,
+            "Cantidad": 112.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 491,
             "Nombre": "Sazón completo Badia 9oz",
             "Precio": 4.0,
-            "Cantidad": 16.0,
+            "Cantidad": 15.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 495,
             "Nombre": "Azúcar blanca 1kg",
             "Precio": 2.2,
-            "Cantidad": 19.0,
+            "Cantidad": 14.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -396,21 +389,21 @@
             "Codigo": 501,
             "Nombre": "Vinagre 1L",
             "Precio": 0.8,
-            "Cantidad": 20.0,
+            "Cantidad": 17.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 502,
             "Nombre": "Vino Seco 1L",
             "Precio": 0.8,
-            "Cantidad": 16.0,
+            "Cantidad": 13.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 503,
             "Nombre": "Muslo de cerdo de 15 a 16lb",
             "Precio": 40.0,
-            "Cantidad": 3.0,
+            "Cantidad": 1.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -424,28 +417,28 @@
             "Codigo": 510,
             "Nombre": "Salchichas 340g",
             "Precio": 2.0,
-            "Cantidad": 10.0,
+            "Cantidad": 6.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 511,
             "Nombre": "Paquetes de muslos de pollo 10lb",
             "Precio": 13.0,
-            "Cantidad": 12.0,
+            "Cantidad": 10.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado aprox 1.9 a 2lb",
             "Precio": 7.0,
-            "Cantidad": 35.0,
+            "Cantidad": 32.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 513,
             "Nombre": "Chorizo vela ahumado 2lb",
             "Precio": 6.5,
-            "Cantidad": 38.0,
+            "Cantidad": 36.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -459,28 +452,28 @@
             "Codigo": 514,
             "Nombre": "Croqueta Vima pollo 500g",
             "Precio": 4.5,
-            "Cantidad": 15.0,
+            "Cantidad": 13.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 515,
             "Nombre": "Chuletas de cerdo 5lb",
             "Precio": 14.0,
-            "Cantidad": 2.0,
+            "Cantidad": 3.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 517,
             "Nombre": "Atún en aceite 1kg",
             "Precio": 10.0,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 496,
             "Nombre": "Bote de sal 737g",
             "Precio": 1.5,
-            "Cantidad": 31.0,
+            "Cantidad": 27.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -494,7 +487,7 @@
             "Codigo": 524,
             "Nombre": "Aceite 1L",
             "Precio": 4.8,
-            "Cantidad": 5.0,
+            "Cantidad": 1.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -543,7 +536,7 @@
             "Codigo": 538,
             "Nombre": "Combo regalo mujer",
             "Precio": 35.0,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -648,7 +641,7 @@
             "Codigo": 564,
             "Nombre": "Sorbeto avellana y chocolate 80g",
             "Precio": 0.8,
-            "Cantidad": 32.0,
+            "Cantidad": 27.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -662,7 +655,7 @@
             "Codigo": 566,
             "Nombre": "Pechuga de pollo 2kg",
             "Precio": 16.0,
-            "Cantidad": 18.0,
+            "Cantidad": 16.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
