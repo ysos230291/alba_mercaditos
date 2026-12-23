@@ -512,34 +512,6 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
-            "Codigo": 536,
-            "Nombre": "Combo ensalada fría",
-            "Precio": 28.0,
-            "Cantidad": 3.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 537,
-            "Nombre": "Combo básico",
-            "Precio": 45.0,
-            "Cantidad": 4.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 538,
-            "Nombre": "Combo regalo mujer",
-            "Precio": 35.0,
-            "Cantidad": 3.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 539,
-            "Nombre": "Combo regalo hombre",
-            "Precio": 35.0,
-            "Cantidad": 3.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
             "Codigo": 546,
             "Nombre": "Pack 6 cervezas Presidente",
             "Precio": 6.0,
