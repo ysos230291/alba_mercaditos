@@ -46,7 +46,7 @@
             "Codigo": 144,
             "Nombre": "Crema Ruavieja 700ml",
             "Precio": 17.0,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -186,7 +186,7 @@
             "Codigo": 420,
             "Nombre": "Dulce de coco Ancel 482g",
             "Precio": 6.5,
-            "Cantidad": 33.0,
+            "Cantidad": 32.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -228,7 +228,7 @@
             "Codigo": 447,
             "Nombre": "Pasta bocadito 500g",
             "Precio": 5.0,
-            "Cantidad": 14.0,
+            "Cantidad": 13.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -263,7 +263,7 @@
             "Codigo": 453,
             "Nombre": "Arroz  importado 1kg",
             "Precio": 1.8,
-            "Cantidad": 10.0,
+            "Cantidad": 8.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -326,7 +326,7 @@
             "Codigo": 467,
             "Nombre": "Pack 6 refresco cola lata",
             "Precio": 4.5,
-            "Cantidad": 30.0,
+            "Cantidad": 29.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -368,14 +368,14 @@
             "Codigo": 499,
             "Nombre": "Zumo de limón 1L",
             "Precio": 0.8,
-            "Cantidad": 29.0,
+            "Cantidad": 28.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 500,
             "Nombre": "Zumo de naranja 1L",
             "Precio": 0.8,
-            "Cantidad": 29.0,
+            "Cantidad": 28.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -393,38 +393,31 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
-            "Codigo": 505,
-            "Nombre": "Muslo de cerdo 17 a 18lb",
-            "Precio": 45.0,
-            "Cantidad": 1.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
             "Codigo": 510,
             "Nombre": "Salchichas 340g",
             "Precio": 2.0,
-            "Cantidad": 6.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 511,
             "Nombre": "Paquetes de muslos de pollo 10lb",
             "Precio": 13.0,
-            "Cantidad": 10.0,
+            "Cantidad": 9.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado aprox 1.9 a 2lb",
             "Precio": 7.0,
-            "Cantidad": 30.0,
+            "Cantidad": 29.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 513,
             "Nombre": "Chorizo vela ahumado 2lb",
             "Precio": 6.5,
-            "Cantidad": 35.0,
+            "Cantidad": 34.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -474,13 +467,6 @@
             "Nombre": "Aceite 1L",
             "Precio": 4.8,
             "Cantidad": 12.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 525,
-            "Nombre": "Medio queso Gouda",
-            "Precio": 18.0,
-            "Cantidad": 2.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -536,7 +522,7 @@
             "Codigo": 553,
             "Nombre": "Chocolate con leche",
             "Precio": 5.0,
-            "Cantidad": 26.0,
+            "Cantidad": 25.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -557,7 +543,7 @@
             "Codigo": 556,
             "Nombre": "Pringles Fresko Cheddar Cheese",
             "Precio": 2.5,
-            "Cantidad": 20.0,
+            "Cantidad": 19.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -620,14 +606,14 @@
             "Codigo": 566,
             "Nombre": "Pechuga de pollo 2kg",
             "Precio": 16.0,
-            "Cantidad": 16.0,
+            "Cantidad": 15.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 567,
             "Nombre": "Bacon 340g",
             "Precio": 3.0,
-            "Cantidad": 16.0,
+            "Cantidad": 15.0,
             "Categoria": "Ofertas Fin de año"
         }
     ],
