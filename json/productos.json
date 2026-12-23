@@ -260,6 +260,13 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
+            "Codigo": 453,
+            "Nombre": "Arroz  importado 1kg",
+            "Precio": 1.8,
+            "Cantidad": 10.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
             "Codigo": 455,
             "Nombre": "Spaguettis 500g",
             "Precio": 1.2,
