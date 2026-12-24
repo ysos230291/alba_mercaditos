@@ -18,7 +18,7 @@
             "Codigo": 59,
             "Nombre": "Caja 24 dulces importados",
             "Precio": 8.0,
-            "Cantidad": 6.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -60,7 +60,7 @@
             "Codigo": 155,
             "Nombre": "Yogurt Yokey piña colada",
             "Precio": 5.5,
-            "Cantidad": 6.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -74,7 +74,7 @@
             "Codigo": 222,
             "Nombre": "Blister Agua 500ml x12",
             "Precio": 7.0,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -95,21 +95,21 @@
             "Codigo": 336,
             "Nombre": "Café Bustelo 283g",
             "Precio": 8.0,
-            "Cantidad": 7.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 30,
             "Nombre": "Galletas Roundy  chocolate",
             "Precio": 0.9,
-            "Cantidad": 20.0,
+            "Cantidad": 19.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 31,
             "Nombre": "Galletas Roundy fresa",
             "Precio": 0.9,
-            "Cantidad": 24.0,
+            "Cantidad": 23.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -186,21 +186,21 @@
             "Codigo": 420,
             "Nombre": "Dulce de coco Ancel 482g",
             "Precio": 6.5,
-            "Cantidad": 32.0,
+            "Cantidad": 31.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 421,
             "Nombre": "Frijol negro 1kg",
             "Precio": 2.5,
-            "Cantidad": 18.0,
+            "Cantidad": 16.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 424,
             "Nombre": "mermelada de guayaba 3kg",
             "Precio": 7.0,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -214,21 +214,21 @@
             "Codigo": 445,
             "Nombre": "Galletas soda 7 tacos",
             "Precio": 3.5,
-            "Cantidad": 31.0,
+            "Cantidad": 29.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 446,
             "Nombre": "Crakeñas 4 tacos mantequilla",
             "Precio": 3.2,
-            "Cantidad": 14.0,
+            "Cantidad": 12.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 447,
             "Nombre": "Pasta bocadito 500g",
             "Precio": 5.0,
-            "Cantidad": 13.0,
+            "Cantidad": 12.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -249,7 +249,7 @@
             "Codigo": 451,
             "Nombre": "Café Cubita 460g",
             "Precio": 7.0,
-            "Cantidad": 34.0,
+            "Cantidad": 32.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -263,14 +263,14 @@
             "Codigo": 453,
             "Nombre": "Arroz  importado 1kg",
             "Precio": 1.8,
-            "Cantidad": 8.0,
+            "Cantidad": 154.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 455,
             "Nombre": "Spaguettis 500g",
             "Precio": 1.2,
-            "Cantidad": 11.0,
+            "Cantidad": 10.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -291,14 +291,7 @@
             "Codigo": 458,
             "Nombre": "Cerveza Cristal 24u",
             "Precio": 26.0,
-            "Cantidad": 8.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 461,
-            "Nombre": "Pack 6 refresco limón lata",
-            "Precio": 4.5,
-            "Cantidad": 1.0,
+            "Cantidad": 7.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -319,21 +312,21 @@
             "Codigo": 465,
             "Nombre": "Leche condensada",
             "Precio": 1.5,
-            "Cantidad": 13.0,
+            "Cantidad": 8.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 467,
             "Nombre": "Pack 6 refresco cola lata",
             "Precio": 4.5,
-            "Cantidad": 29.0,
+            "Cantidad": 28.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 473,
             "Nombre": "Mayonesa Celorrio",
             "Precio": 4.5,
-            "Cantidad": 15.0,
+            "Cantidad": 14.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -347,7 +340,7 @@
             "Codigo": 491,
             "Nombre": "Sazón completo Badia 9oz",
             "Precio": 4.0,
-            "Cantidad": 15.0,
+            "Cantidad": 13.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -368,14 +361,14 @@
             "Codigo": 499,
             "Nombre": "Zumo de limón 1L",
             "Precio": 0.8,
-            "Cantidad": 28.0,
+            "Cantidad": 27.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 500,
             "Nombre": "Zumo de naranja 1L",
             "Precio": 0.8,
-            "Cantidad": 28.0,
+            "Cantidad": 27.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -403,14 +396,14 @@
             "Codigo": 511,
             "Nombre": "Paquetes de muslos de pollo 10lb",
             "Precio": 13.0,
-            "Cantidad": 9.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado aprox 1.9 a 2lb",
             "Precio": 7.0,
-            "Cantidad": 29.0,
+            "Cantidad": 27.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -424,7 +417,7 @@
             "Codigo": 460,
             "Nombre": "Cerveza importada x unidad",
             "Precio": 1.1,
-            "Cantidad": 61.0,
+            "Cantidad": 49.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -438,7 +431,7 @@
             "Codigo": 515,
             "Nombre": "Chuletas de cerdo 5lb",
             "Precio": 14.0,
-            "Cantidad": 3.0,
+            "Cantidad": 6.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -466,14 +459,14 @@
             "Codigo": 524,
             "Nombre": "Aceite 1L",
             "Precio": 4.8,
-            "Cantidad": 12.0,
+            "Cantidad": 10.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 526,
             "Nombre": "Aceite 900ml",
             "Precio": 4.2,
-            "Cantidad": 5.0,
+            "Cantidad": 3.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -488,13 +481,6 @@
             "Nombre": "Lata de coctel de frutas",
             "Precio": 3.0,
             "Cantidad": 56.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 531,
-            "Nombre": "Pizza especial mixta familiar",
-            "Precio": 13.0,
-            "Cantidad": 1.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -522,7 +508,7 @@
             "Codigo": 553,
             "Nombre": "Chocolate con leche",
             "Precio": 5.0,
-            "Cantidad": 25.0,
+            "Cantidad": 24.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -571,14 +557,14 @@
             "Codigo": 561,
             "Nombre": "Sorbeto Limón 80g",
             "Precio": 0.8,
-            "Cantidad": 41.0,
+            "Cantidad": 40.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 562,
             "Nombre": "Sorbeto Chocolate blanco 80g",
             "Precio": 0.8,
-            "Cantidad": 46.0,
+            "Cantidad": 44.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -592,7 +578,7 @@
             "Codigo": 564,
             "Nombre": "Sorbeto avellana y chocolate 80g",
             "Precio": 0.8,
-            "Cantidad": 25.0,
+            "Cantidad": 23.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -613,7 +599,7 @@
             "Codigo": 567,
             "Nombre": "Bacon 340g",
             "Precio": 3.0,
-            "Cantidad": 15.0,
+            "Cantidad": 14.0,
             "Categoria": "Ofertas Fin de año"
         }
     ],
