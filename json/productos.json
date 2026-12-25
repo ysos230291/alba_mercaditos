@@ -270,7 +270,7 @@
             "Codigo": 455,
             "Nombre": "Spaguettis 500g",
             "Precio": 1.2,
-            "Cantidad": 10.0,
+            "Cantidad": 9.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -361,7 +361,7 @@
             "Codigo": 499,
             "Nombre": "Zumo de limón 1L",
             "Precio": 0.8,
-            "Cantidad": 27.0,
+            "Cantidad": 26.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -396,14 +396,14 @@
             "Codigo": 511,
             "Nombre": "Paquetes de muslos de pollo 10lb",
             "Precio": 13.0,
-            "Cantidad": 5.0,
+            "Cantidad": 3.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado aprox 1.9 a 2lb",
             "Precio": 7.0,
-            "Cantidad": 27.0,
+            "Cantidad": 25.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -431,7 +431,7 @@
             "Codigo": 515,
             "Nombre": "Chuletas de cerdo 5lb",
             "Precio": 14.0,
-            "Cantidad": 6.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -460,6 +460,13 @@
             "Nombre": "Aceite 1L",
             "Precio": 4.8,
             "Cantidad": 10.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 525,
+            "Nombre": "Medio queso Gouda",
+            "Precio": 18.0,
+            "Cantidad": 1.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -601,6 +608,13 @@
             "Precio": 3.0,
             "Cantidad": 14.0,
             "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 571,
+            "Nombre": "Media paleta asada de cerdo 18 a 19lb",
+            "Precio": 52.0,
+            "Cantidad": 4.0,
+            "Categoria": "Cárnicos y embutidos"
         }
     ],
     "remitentes": [
