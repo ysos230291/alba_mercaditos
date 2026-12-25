@@ -316,6 +316,13 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
+            "Codigo": 466,
+            "Nombre": "Leche Lela 1kg",
+            "Precio": 7.0,
+            "Cantidad": 23.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
             "Codigo": 467,
             "Nombre": "Pack 6 refresco cola lata",
             "Precio": 4.5,
@@ -611,10 +618,17 @@
         },
         {
             "Codigo": 571,
-            "Nombre": "Media paleta asada de cerdo 18 a 19lb",
-            "Precio": 52.0,
-            "Cantidad": 4.0,
-            "Categoria": "Cárnicos y embutidos"
+            "Nombre": "Media paleta asada de cerdo 8.3 a 9 lb",
+            "Precio": 24.0,
+            "Cantidad": 2.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 572,
+            "Nombre": "Media paleta asada de cerdo 9.4 a 9.9lb",
+            "Precio": 28.0,
+            "Cantidad": 6.0,
+            "Categoria": "Ofertas Fin de año"
         }
     ],
     "remitentes": [
