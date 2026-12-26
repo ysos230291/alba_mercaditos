@@ -4,7 +4,7 @@
             "Codigo": 27,
             "Nombre": "Turrón blando de almendras",
             "Precio": 4.0,
-            "Cantidad": 17.0,
+            "Cantidad": 16.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -89,13 +89,6 @@
             "Nombre": "Ron Santiago Añejo 8 años",
             "Precio": 20.0,
             "Cantidad": 9.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 336,
-            "Nombre": "Café Bustelo 283g",
-            "Precio": 8.0,
-            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -193,7 +186,7 @@
             "Codigo": 421,
             "Nombre": "Frijol negro 1kg",
             "Precio": 2.5,
-            "Cantidad": 16.0,
+            "Cantidad": 12.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -256,21 +249,21 @@
             "Codigo": 452,
             "Nombre": "Frijol Colorado 1 Kg",
             "Precio": 2.5,
-            "Cantidad": 26.0,
+            "Cantidad": 23.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 453,
             "Nombre": "Arroz  importado 1kg",
             "Precio": 1.8,
-            "Cantidad": 154.0,
+            "Cantidad": 149.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 455,
             "Nombre": "Spaguettis 500g",
             "Precio": 1.2,
-            "Cantidad": 9.0,
+            "Cantidad": 7.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -291,7 +284,7 @@
             "Codigo": 458,
             "Nombre": "Cerveza Cristal 24u",
             "Precio": 26.0,
-            "Cantidad": 7.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -319,7 +312,7 @@
             "Codigo": 466,
             "Nombre": "Leche Lela 1kg",
             "Precio": 7.0,
-            "Cantidad": 23.0,
+            "Cantidad": 22.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -333,7 +326,7 @@
             "Codigo": 473,
             "Nombre": "Mayonesa Celorrio",
             "Precio": 4.5,
-            "Cantidad": 14.0,
+            "Cantidad": 12.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -354,7 +347,7 @@
             "Codigo": 495,
             "Nombre": "Azúcar blanca 1kg",
             "Precio": 2.2,
-            "Cantidad": 14.0,
+            "Cantidad": 13.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -375,7 +368,7 @@
             "Codigo": 500,
             "Nombre": "Zumo de naranja 1L",
             "Precio": 0.8,
-            "Cantidad": 27.0,
+            "Cantidad": 26.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -403,14 +396,14 @@
             "Codigo": 511,
             "Nombre": "Paquetes de muslos de pollo 10lb",
             "Precio": 13.0,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado aprox 1.9 a 2lb",
             "Precio": 7.0,
-            "Cantidad": 25.0,
+            "Cantidad": 23.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -445,35 +438,35 @@
             "Codigo": 517,
             "Nombre": "Atún en aceite 1kg",
             "Precio": 10.0,
-            "Cantidad": 3.0,
+            "Cantidad": 2.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 496,
             "Nombre": "Bote de sal 737g",
             "Precio": 1.5,
-            "Cantidad": 27.0,
+            "Cantidad": 26.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 81,
             "Nombre": "Aceitunas sin hueso 230g",
             "Precio": 4.2,
-            "Cantidad": 38.0,
+            "Cantidad": 37.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 524,
             "Nombre": "Aceite 1L",
             "Precio": 4.8,
-            "Cantidad": 10.0,
+            "Cantidad": 9.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 525,
             "Nombre": "Medio queso Gouda",
             "Precio": 18.0,
-            "Cantidad": 1.0,
+            "Cantidad": 8.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -522,7 +515,7 @@
             "Codigo": 553,
             "Nombre": "Chocolate con leche",
             "Precio": 5.0,
-            "Cantidad": 24.0,
+            "Cantidad": 23.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -606,28 +599,28 @@
             "Codigo": 566,
             "Nombre": "Pechuga de pollo 2kg",
             "Precio": 16.0,
-            "Cantidad": 15.0,
+            "Cantidad": 14.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 567,
             "Nombre": "Bacon 340g",
             "Precio": 3.0,
-            "Cantidad": 14.0,
+            "Cantidad": 12.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 571,
             "Nombre": "Media paleta asada de cerdo 8.3 a 9 lb",
             "Precio": 24.0,
-            "Cantidad": 2.0,
+            "Cantidad": 1.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 572,
             "Nombre": "Media paleta asada de cerdo 9.4 a 9.9lb",
             "Precio": 28.0,
-            "Cantidad": 6.0,
+            "Cantidad": 4.0,
             "Categoria": "Ofertas Fin de año"
         }
     ],
