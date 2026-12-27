@@ -1,13 +1,6 @@
 {
     "productos": [
         {
-            "Codigo": 27,
-            "Nombre": "Turrón blando de almendras",
-            "Precio": 4.0,
-            "Cantidad": 11.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
             "Codigo": 58,
             "Nombre": "Fruta bomba almíbar 963g",
             "Precio": 10.0,
