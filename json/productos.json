@@ -29,13 +29,6 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
-            "Codigo": 155,
-            "Nombre": "Yogurt Yokey piña colada",
-            "Precio": 5.5,
-            "Cantidad": 4.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
             "Codigo": 179,
             "Nombre": "Kermato 330ml",
             "Precio": 1.0,
@@ -137,7 +130,7 @@
             "Codigo": 417,
             "Nombre": "Galletas Deli Craker 5 tacos Queso",
             "Precio": 3.8,
-            "Cantidad": 53.0,
+            "Cantidad": 52.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -172,14 +165,14 @@
             "Codigo": 445,
             "Nombre": "Galletas soda 7 tacos",
             "Precio": 3.5,
-            "Cantidad": 21.0,
+            "Cantidad": 20.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 447,
             "Nombre": "Pasta bocadito 500g",
             "Precio": 5.0,
-            "Cantidad": 11.0,
+            "Cantidad": 10.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -207,14 +200,14 @@
             "Codigo": 452,
             "Nombre": "Frijol Colorado 1 Kg",
             "Precio": 2.5,
-            "Cantidad": 14.0,
+            "Cantidad": 12.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 453,
             "Nombre": "Arroz  importado 1kg",
             "Precio": 1.8,
-            "Cantidad": 125.0,
+            "Cantidad": 119.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -228,21 +221,21 @@
             "Codigo": 457,
             "Nombre": "Caja 24 cerveza importada Hollandia/Shekels",
             "Precio": 24.0,
-            "Cantidad": 16.0,
+            "Cantidad": 14.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 461,
             "Nombre": "Pack 6 refresco limón lata",
             "Precio": 4.5,
-            "Cantidad": 6.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 462,
             "Nombre": "Pack 6 lata refresco naranja",
             "Precio": 4.5,
-            "Cantidad": 5.0,
+            "Cantidad": 4.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -277,7 +270,7 @@
             "Codigo": 473,
             "Nombre": "Mayonesa Celorrio",
             "Precio": 4.5,
-            "Cantidad": 6.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -291,13 +284,6 @@
             "Codigo": 491,
             "Nombre": "Sazón completo Badia 9oz",
             "Precio": 4.0,
-            "Cantidad": 11.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 495,
-            "Nombre": "Azúcar blanca 1kg",
-            "Precio": 2.2,
             "Cantidad": 10.0,
             "Categoria": "Ofertas Fin de año"
         },
@@ -319,14 +305,14 @@
             "Codigo": 500,
             "Nombre": "Zumo de naranja 1L",
             "Precio": 0.8,
-            "Cantidad": 26.0,
+            "Cantidad": 25.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 501,
             "Nombre": "Vinagre 1L",
             "Precio": 0.8,
-            "Cantidad": 16.0,
+            "Cantidad": 15.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -347,7 +333,7 @@
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado aprox 1.9 a 2lb",
             "Precio": 7.0,
-            "Cantidad": 20.0,
+            "Cantidad": 17.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -375,7 +361,7 @@
             "Codigo": 496,
             "Nombre": "Bote de sal 737g",
             "Precio": 1.5,
-            "Cantidad": 21.0,
+            "Cantidad": 18.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -389,14 +375,14 @@
             "Codigo": 524,
             "Nombre": "Aceite 1L",
             "Precio": 4.8,
-            "Cantidad": 7.0,
+            "Cantidad": 4.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 525,
             "Nombre": "Medio queso Gouda",
             "Precio": 18.0,
-            "Cantidad": 6.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -418,13 +404,6 @@
             "Nombre": "Pack 6 cervezas Presidente",
             "Precio": 6.0,
             "Cantidad": 11.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 548,
-            "Nombre": "Ajo en polvo Badia 9oz",
-            "Precio": 4.5,
-            "Cantidad": 3.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -480,7 +459,7 @@
             "Codigo": 560,
             "Nombre": "Néctar pera Fresko 330ml X6",
             "Precio": 5.5,
-            "Cantidad": 6.0,
+            "Cantidad": 4.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -522,21 +501,14 @@
             "Codigo": 566,
             "Nombre": "Pechuga de pollo 2kg",
             "Precio": 16.0,
-            "Cantidad": 10.0,
+            "Cantidad": 8.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 567,
             "Nombre": "Bacon 340g",
             "Precio": 3.0,
-            "Cantidad": 11.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 571,
-            "Nombre": "Media paleta asada de cerdo 8.3 a 9 lb",
-            "Precio": 24.0,
-            "Cantidad": 1.0,
+            "Cantidad": 10.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
