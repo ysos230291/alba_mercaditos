@@ -172,7 +172,7 @@
             "Codigo": 445,
             "Nombre": "Galletas soda 7 tacos",
             "Precio": 3.5,
-            "Cantidad": 25.0,
+            "Cantidad": 21.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -207,14 +207,14 @@
             "Codigo": 452,
             "Nombre": "Frijol Colorado 1 Kg",
             "Precio": 2.5,
-            "Cantidad": 16.0,
+            "Cantidad": 14.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 453,
             "Nombre": "Arroz  importado 1kg",
             "Precio": 1.8,
-            "Cantidad": 137.0,
+            "Cantidad": 125.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -263,7 +263,7 @@
             "Codigo": 466,
             "Nombre": "Leche Lela 1kg",
             "Precio": 7.0,
-            "Cantidad": 15.0,
+            "Cantidad": 11.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -277,7 +277,7 @@
             "Codigo": 473,
             "Nombre": "Mayonesa Celorrio",
             "Precio": 4.5,
-            "Cantidad": 8.0,
+            "Cantidad": 6.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -312,7 +312,7 @@
             "Codigo": 499,
             "Nombre": "Zumo de limón 1L",
             "Precio": 0.8,
-            "Cantidad": 26.0,
+            "Cantidad": 25.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -333,7 +333,7 @@
             "Codigo": 502,
             "Nombre": "Vino Seco 1L",
             "Precio": 0.8,
-            "Cantidad": 12.0,
+            "Cantidad": 11.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -347,7 +347,7 @@
             "Codigo": 512,
             "Nombre": "Jamón Seco ahumado aprox 1.9 a 2lb",
             "Precio": 7.0,
-            "Cantidad": 21.0,
+            "Cantidad": 20.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -372,24 +372,17 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
-            "Codigo": 515,
-            "Nombre": "Chuletas de cerdo 5lb",
-            "Precio": 14.0,
-            "Cantidad": 2.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
             "Codigo": 496,
             "Nombre": "Bote de sal 737g",
             "Precio": 1.5,
-            "Cantidad": 22.0,
+            "Cantidad": 21.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 81,
             "Nombre": "Aceitunas sin hueso 230g",
             "Precio": 4.2,
-            "Cantidad": 35.0,
+            "Cantidad": 34.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -407,17 +400,10 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
-            "Codigo": 526,
-            "Nombre": "Aceite 900ml",
-            "Precio": 4.2,
-            "Cantidad": 1.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
             "Codigo": 415,
             "Nombre": "Melocotón en almíbar 425g",
             "Precio": 3.0,
-            "Cantidad": 11.0,
+            "Cantidad": 10.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -431,21 +417,21 @@
             "Codigo": 546,
             "Nombre": "Pack 6 cervezas Presidente",
             "Precio": 6.0,
-            "Cantidad": 12.0,
+            "Cantidad": 11.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 548,
             "Nombre": "Ajo en polvo Badia 9oz",
             "Precio": 4.5,
-            "Cantidad": 4.0,
+            "Cantidad": 3.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 552,
             "Nombre": "Pasta de tomate Celorrio 800g",
             "Precio": 3.5,
-            "Cantidad": 18.0,
+            "Cantidad": 17.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -480,7 +466,7 @@
             "Codigo": 557,
             "Nombre": "Pringles Fresko Cream & Onion",
             "Precio": 2.5,
-            "Cantidad": 18.0,
+            "Cantidad": 17.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -515,7 +501,7 @@
             "Codigo": 563,
             "Nombre": "Sorbeto chocolate 80g",
             "Precio": 0.8,
-            "Cantidad": 46.0,
+            "Cantidad": 40.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -536,14 +522,14 @@
             "Codigo": 566,
             "Nombre": "Pechuga de pollo 2kg",
             "Precio": 16.0,
-            "Cantidad": 11.0,
+            "Cantidad": 10.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
             "Codigo": 567,
             "Nombre": "Bacon 340g",
             "Precio": 3.0,
-            "Cantidad": 12.0,
+            "Cantidad": 11.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
