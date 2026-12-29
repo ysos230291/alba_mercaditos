@@ -260,10 +260,24 @@
             "Categoria": "Ofertas Fin de año"
         },
         {
+            "Codigo": 469,
+            "Nombre": "Detergente 1kg",
+            "Precio": 3.0,
+            "Cantidad": 40.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
             "Codigo": 473,
             "Nombre": "Mayonesa Celorrio",
             "Precio": 4.5,
             "Cantidad": 5.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 476,
+            "Nombre": "Paquetes de bombones 500g",
+            "Precio": 5.5,
+            "Cantidad": 12.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -319,7 +333,7 @@
             "Codigo": 511,
             "Nombre": "Paquetes de muslos de pollo 10lb",
             "Precio": 13.0,
-            "Cantidad": 3.0,
+            "Cantidad": 7.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
@@ -348,6 +362,13 @@
             "Nombre": "Croqueta Vima pollo 500g",
             "Precio": 4.5,
             "Cantidad": 11.0,
+            "Categoria": "Ofertas Fin de año"
+        },
+        {
+            "Codigo": 515,
+            "Nombre": "Chuletas de cerdo 5lb",
+            "Precio": 14.0,
+            "Cantidad": 5.0,
             "Categoria": "Ofertas Fin de año"
         },
         {
