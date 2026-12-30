@@ -1,20 +1,5 @@
 {
-    "productos": [
-        {
-            "Codigo": 561,
-            "Nombre": "Sorbeto Limón 80g",
-            "Precio": 0.8,
-            "Cantidad": 40.0,
-            "Categoria": "Ofertas Fin de año"
-        },
-        {
-            "Codigo": 562,
-            "Nombre": "Sorbeto Chocolate blanco 80g",
-            "Precio": 0.8,
-            "Cantidad": 41.0,
-            "Categoria": "Ofertas Fin de año"
-        }
-    ],
+    "productos": [],
     "remitentes": [
         {
             "Id": 1,
